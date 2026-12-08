@@ -15,12 +15,12 @@ A hand-picked list of **TUI (Terminal User Interface)** tools that bring AI-assi
 
 | # | Name | ⭐ Stars | Language | Description | Key Features |
 |---|------|---------|----------|-------------|--------------|
-| 1 | [**OpenCode**](https://github.com/anomalyco/opencode) | 231.5k | TypeScript | The open source coding agent. | 🧠 Plan/Implement modes · 🎨 TUI-first · 🔌 Multi-provider · 📝 Inline diff editing · 🗂 File-aware context · ⚡ Terminal-native |
-| 2 | [**Claude Code**](https://github.com/anthropics/claude-code) | 158.4k | Python | Anthropic's agentic coding tool that lives in your terminal. | 🧠 Agentic loop · 📚 Codebase understanding · 🌳 Git workflows · 🛠 MCP tools · 🤝 Sub-agents · 💬 Natural language |
-| 3 | [**Codex**](https://github.com/openai/codex) | 137.5k | Rust | OpenAI's lightweight coding agent for the terminal. | 🪶 Lightweight binary · 🦀 Rust-powered · 🔌 OpenAI models · 🔒 Sandboxed exec · ⚡ Fast & snappy |
-| 4 | [**Pi**](https://github.com/earendil-works/pi) | 126.0k | TypeScript | AI agent toolkit with a unified LLM API, agent loop, and coding-agent TUI. | 🧠 Agent loop · 📜 TypeScript · 🔌 Unified LLM API · 🛠 Tools · 🖥 TUI |
-| 5 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) | 109.7k | TypeScript | Google's AI agent with Gemini in your terminal. | 🌟 Gemini powered · 🛠 MCP client/server · 🔓 Open source · 🧩 Multi-tool orchestration · ⚡ Fast startup |
-| 6 | [**OpenHands**](https://github.com/OpenHands/OpenHands) | 95.0k | Python | Open-source autonomous coding agent with a model-agnostic interactive terminal CLI. | 🧠 Agentic · 🐍 Python · 🖥 TUI · 🔌 Multi-provider · 🛠 MCP |
+| 1 | [**OpenCode**](https://github.com/anomalyco/opencode) | 231.7k | TypeScript | The open source coding agent. | 🧠 Plan/Implement modes · 🎨 TUI-first · 🔌 Multi-provider · 📝 Inline diff editing · 🗂 File-aware context · ⚡ Terminal-native |
+| 2 | [**Claude Code**](https://github.com/anthropics/claude-code) | 158.5k | Python | Anthropic's agentic coding tool that lives in your terminal. | 🧠 Agentic loop · 📚 Codebase understanding · 🌳 Git workflows · 🛠 MCP tools · 🤝 Sub-agents · 💬 Natural language |
+| 3 | [**Codex**](https://github.com/openai/codex) | 137.6k | Rust | OpenAI's lightweight coding agent for the terminal. | 🪶 Lightweight binary · 🦀 Rust-powered · 🔌 OpenAI models · 🔒 Sandboxed exec · ⚡ Fast & snappy |
+| 4 | [**Pi**](https://github.com/earendil-works/pi) | 126.1k | TypeScript | AI agent toolkit with a unified LLM API, agent loop, and coding-agent TUI. | 🧠 Agent loop · 📜 TypeScript · 🔌 Unified LLM API · 🛠 Tools · 🖥 TUI |
+| 5 | [**Gemini CLI**](https://github.com/google-gemini/gemini-cli) | 109.8k | TypeScript | Google's AI agent with Gemini in your terminal. | 🌟 Gemini powered · 🛠 MCP client/server · 🔓 Open source · 🧩 Multi-tool orchestration · ⚡ Fast startup |
+| 6 | [**OpenHands**](https://github.com/OpenHands/OpenHands) | 95.1k | Python | Open-source autonomous coding agent with a model-agnostic interactive terminal CLI. | 🧠 Agentic · 🐍 Python · 🖥 TUI · 🔌 Multi-provider · 🛠 MCP |
 | 7 | [**Open Interpreter**](https://github.com/openinterpreter/openinterpreter) | 69.0k | Rust | Coding agent for open models (DeepSeek, Kimi, Qwen). | 🧠 ReAct agent · 🦀 Rust · 🏠 Local-first · 🌍 Open models · 🛠 Rich tool set |
 | 8 | [**Goose**](https://github.com/aaif-goose/goose) | 57.4k | Rust | Extensible on-machine AI agent that writes, edits, and tests code with any LLM. | 🧠 Agentic · 🦀 Rust · 🔌 Multi-provider · 🛠 MCP & extensions · 🏠 On-machine |
 | 9 | [**Aider**](https://github.com/Aider-AI/aider) | 50.4k | Python | AI pair programming in your terminal. | 🤝 Pair programming · 🧠 Multi-model (GPT, Claude, Gemini) · 🌳 Git-aware diffs · 🗺 Map-reduce context · 🎙 Voice coding |
@@ -43,14 +43,14 @@ A hand-picked list of **TUI (Terminal User Interface)** tools that bring AI-assi
 | 26 | [**Command Code**](https://github.com/CommandCodeAI/command-code) | 4.3k | TypeScript | The coding agent that learns your coding taste. | 🧠 Taste learning · 🔌 Multi-model · 🎛 Slash commands · 💾 Checkpoints & forks · 🤝 Team sharing · 🖥 Terminal TUI |
 | 27 | [**abtop**](https://github.com/graykode/abtop) | 3.9k | Rust | Htop-style TUI to monitor Claude Code and Codex sessions, tokens, and limits. | 👁 Monitoring · 💰 Token tracking · 📊 Dashboard · 🦀 Rust · 🖥 TUI |
 | 28 | [**Claude Codex Bridge**](https://github.com/SeemSeam/claude_codex_bridge) | 3.6k | Python | Visible multi-agent CLI workspace for mixing AI coding agents. | 🤖 Multi-agent · 🖥 Tmux workspace · 🔄 Agent mixing · 👁 Visible execution |
-| 29 | [**Grok CLI**](https://github.com/superagent-ai/grok-cli) | 3.5k | TypeScript | Terminal coding agent for xAI's Grok with subagents and web/X search. | 🧠 Agentic · 📜 TypeScript · 🤝 Sub-agents · 🛠 MCP · 🔎 Web/X search |
-| 30 | [**Toad**](https://github.com/batrachianai/toad) | 3.5k | Python | Unified terminal UI to run and switch between multiple AI coding agents. | 🤖 Multi-agent · 🎛 Orchestration · 🖥 TUI · 📊 Agent state · 🐍 Python |
+| 29 | [**Toad**](https://github.com/batrachianai/toad) | 3.5k | Python | Unified terminal UI to run and switch between multiple AI coding agents. | 🤖 Multi-agent · 🎛 Orchestration · 🖥 TUI · 📊 Agent state · 🐍 Python |
+| 30 | [**Grok CLI**](https://github.com/superagent-ai/grok-cli) | 3.5k | TypeScript | Terminal coding agent for xAI's Grok with subagents and web/X search. | 🧠 Agentic · 📜 TypeScript · 🤝 Sub-agents · 🛠 MCP · 🔎 Web/X search |
 | 31 | [**Nanocoder**](https://github.com/Nano-Collective/nanocoder) | 2.6k | TypeScript | Community-built local-first coding agent for your terminal. | 🏠 Local-first · 📜 TypeScript · 🔌 Multi-provider · 🧠 Agentic · 🖥 TUI |
 | 32 | [**Elia**](https://github.com/darrenburns/elia) | 2.5k | Python | Snappy, keyboard-centric terminal UI for chatting with local and cloud LLMs. | 🐍 Python · 🖥 Keyboard-centric TUI · 🔌 Multi-provider · 🦙 Local models · 🎨 Beautiful UI |
 | 33 | [**Ralph TUI**](https://github.com/subsy/ralph-tui) | 2.5k | TypeScript | Terminal orchestrator that loops AI agents through task lists autonomously. | 🎛 Orchestration · 🖥 TUI · 🤖 Multi-agent · 👁 Tracing · 📜 TypeScript |
 | 34 | [**oterm**](https://github.com/ggozad/oterm) | 2.5k | Python | Terminal client for Ollama with persistent chats, tools, and MCP support. | 🐍 Python · 🦙 Ollama-native · 💬 Persistent chats · 🛠 MCP · 🖥 Textual TUI |
 | 35 | [**RA.Aid**](https://github.com/ai-christianson/RA.Aid) | 2.2k | Python | Autonomous coding agent with research, planning, and human-in-the-loop chat. | 📋 Planning · 🐍 Python · 🧠 Autonomous · 🌳 Git · 🖥 TUI |
-| 36 | [**Pi Agent Rust**](https://github.com/Dicklesworthstone/pi_agent_rust) | 2.0k | Rust | High-performance AI coding agent CLI in Rust with zero unsafe code. | 🦀 Rust · ⚡ High-performance · 🧠 Agentic · 🛠 Tools · 🖥 TUI |
+| 36 | [**Pi Agent Rust**](https://github.com/Dicklesworthstone/pi_agent_rust) | 2.1k | Rust | High-performance AI coding agent CLI in Rust with zero unsafe code. | 🦀 Rust · ⚡ High-performance · 🧠 Agentic · 🛠 Tools · 🖥 TUI |
 | 37 | [**Amazon Q Developer CLI**](https://github.com/aws/amazon-q-developer-cli) | 2.0k | Rust | AWS's agentic chat coding experience for the terminal. | 🧠 Agentic · 🦀 Rust · 🛠 MCP & tools · 🖥 TUI · ☁ AWS |
 | 38 | [**Zerostack**](https://github.com/gi-dellav/zerostack) | 1.8k | Rust | Lightweight low-memory coding agent in Rust with a crossterm TUI. | 🦀 Rust · 🪶 Low-memory · 🔌 Multi-provider · 🖥 TUI · ⚡ Fast |
 | 39 | [**Agent Deck**](https://github.com/asheshgoplani/agent-deck) | 1.4k | Go | Terminal mission control to manage and orchestrate many coding-agent sessions. | 🎛 Orchestration · 🤖 Multi-agent · 🌲 Git worktrees · 💰 Cost tracking · ⚡ Go |
@@ -61,16 +61,16 @@ A hand-picked list of **TUI (Terminal User Interface)** tools that bring AI-assi
 | 44 | [**HCom**](https://github.com/aannoo/hcom) | 693 | Rust | Let AI agents message, watch, and spawn each other across terminals. | 💬 Agent communication · 🔄 Cross-terminal · 🧠 Multi-agent orchestration · 🦀 Rust |
 | 45 | [**Tenere**](https://github.com/pythops/tenere) | 688 | Rust | Rust TUI for chatting with LLMs including ChatGPT, llama.cpp, and Ollama. | 🦀 Rust · 🖥 TUI · 🦙 Ollama/llama.cpp · 💬 Chat · ⚡ Streaming |
 | 46 | [**g3**](https://github.com/dhanji/g3) | 522 | Rust | Rust coding agent with chat, planning, and autonomous modes. | 🦀 Rust · 🧠 Agentic · 📋 Planning · 🖥 TUI · 🛠 Tools |
-| 47 | [**PAR LLAMA**](https://github.com/paulrobello/parllama) | 500 | Python | Textual TUI for Ollama and other providers with chat and model management. | 🐍 Python · 🦙 Ollama · 🖥 Textual TUI · 🔌 Multi-provider · 🛠 Model management |
+| 47 | [**PAR LLAMA**](https://github.com/paulrobello/parllama) | 501 | Python | Textual TUI for Ollama and other providers with chat and model management. | 🐍 Python · 🦙 Ollama · 🖥 Textual TUI · 🔌 Multi-provider · 🛠 Model management |
 | 48 | [**Bridle**](https://github.com/neiii/bridle) | 443 | Rust | TUI/CLI config manager for agentic harnesses. | ⚙ Config manager · 🔌 Multi-harness (Claude, OpenCode, Copilot) · 🛠 MCP · 🦀 Rust |
 | 49 | [**Omni**](https://github.com/fajarhide/omni) | 382 | Rust | Noise-canceling context & long-term memory for AI agents. | 🧹 Context distillation · 💾 Long-term memory · 💰 Token savings · 🦀 Rust |
 | 50 | [**Auggie CLI**](https://github.com/augmentcode/auggie) | 298 | Shell | Augment's agentic CLI with a full-screen TUI and whole-codebase context. | 🧠 Agentic · 🖥 Full-screen TUI · 📚 Codebase context · 🛠 MCP · 📝 Diffs |
 | 51 | [**Lanes**](https://github.com/lanes-sh/app) | 284 | — | Mission control for parallel AI coding agents. | 🎛 Parallel agents · 🖥 Orchestration · 🔌 Multi-provider · 📊 Dashboard |
 | 52 | [**LlamaTerm**](https://github.com/adammpkins/llama-terminal-completion) | 194 | Go | AI terminal assistant for any OpenAI-compatible API. | 🦙 Ollama/LM Studio support · 💬 Interactive chat TUI · ⚡ Streaming · 🔌 OpenAI-compatible |
-| 53 | [**amux**](https://github.com/andyrewlee/amux) | 170 | Go | TUI to run coding agents in parallel across tmux sessions and Git worktrees. | 🔀 Parallel · 🤖 Multi-agent · 🪟 tmux · 🌲 Git worktrees · ⚡ Go |
+| 53 | [**amux**](https://github.com/andyrewlee/amux) | 171 | Go | TUI to run coding agents in parallel across tmux sessions and Git worktrees. | 🔀 Parallel · 🤖 Multi-agent · 🪟 tmux · 🌲 Git worktrees · ⚡ Go |
 | 54 | [**OpenKanban**](https://github.com/TechDufus/openkanban) | 158 | Go | TUI kanban board that orchestrates AI coding agents in per-ticket worktrees. | 🎛 Orchestration · 🌲 Git worktrees · 🤖 Multi-agent · 📋 Kanban · ⚡ Go |
 | 55 | [**Steer**](https://github.com/BrendanGraham14/steer) | 137 | Rust | TUI-first coding agent in Rust with vim editing and themes. | 🦀 Rust · 🖥 TUI · ✏ Vim editing · 🔌 Multi-provider · 🛠 MCP |
-| 56 | [**Factory Droid**](https://github.com/Factory-AI/factory) | 117 | — | Factory's Droid agent: a full-screen terminal TUI plus headless mode. | 🧠 Agentic · 🖥 TUI · 📝 Diffs · 🛠 MCP · 🤖 Droid agent |
+| 56 | [**Factory Droid**](https://github.com/Factory-AI/factory) | 120 | — | Factory's Droid agent: a full-screen terminal TUI plus headless mode. | 🧠 Agentic · 🖥 TUI · 📝 Diffs · 🛠 MCP · 🤖 Droid agent |
 
 ---
 
