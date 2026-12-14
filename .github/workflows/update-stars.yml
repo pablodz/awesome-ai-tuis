@@ -4,7 +4,17 @@ on:
   schedule:
     # Runs every day at 06:00 UTC
     - cron: "0 6 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "data/tuis.json"
+      - "scripts/update_stars.py"
   workflow_dispatch:  # Allow manual trigger
+
+concurrency:
+  group: update-stars
+  cancel-in-progress: false
 
 permissions:
   contents: write

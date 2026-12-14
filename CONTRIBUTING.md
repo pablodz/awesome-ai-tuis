@@ -1,80 +1,82 @@
 # Contributing to awesome-ai-tuis
 
-Thanks for helping grow this list! Here's how to add a TUI.
+Thanks for helping grow this list! Here is how to add or update a tool.
 
 ## 🚀 Quick Start
 
-1. **Fork** this repo
-2. **Add** your TUI row to [`README.md`](README.md)
-3. **Open a Pull Request**
+1. **Fork** this repository.
+2. **Edit [`data/tuis.json`](data/tuis.json)** — do **not** edit `README.md` directly (it is auto-generated from `data/tuis.json` when your PR is merged and every day at 06:00 UTC).
+3. **Validate locally** (optional, also checked automatically in CI):
+   ```bash
+   python scripts/update_stars.py --validate
+   ```
+4. **Open a Pull Request** with a descriptive title such as `Add MyTUI`.
 
-## 📋 Row Template
+## 📋 Entry Template
 
-```markdown
-| # | [**ToolName**](https://github.com/owner/repo) | ⭐ Stars | Language | Short description. | 🏷 Feature1 · 🏷 Feature2 · 🏷 Feature3 |
+Add your entry to the `tuis` array in [`data/tuis.json`](data/tuis.json):
+
+```json
+{
+  "repo": "owner/repo",
+  "name": "ToolName",
+  "category": "coding-agents",
+  "language": "Rust",
+  "description": "Short one-line description under 140 characters.",
+  "features": [
+    "🧠 Agentic loop",
+    "🔌 Multi-provider",
+    "🛠 MCP",
+    "🦀 Rust"
+  ]
+}
 ```
 
-Example:
+For commercial / closed-source terminal coding agents without a primary public GitHub repository, add an entry to the `commercial` array instead:
 
-```markdown
-| 29 | [**MyTUI**](https://github.com/myname/mytui) | 150 | Rust | Blazing fast AI coding TUI with agentic loop. | ⚡ Fast · 🧠 Agentic loop · 🔌 Multi-provider · 🦀 Rust |
+```json
+{
+  "name": "ToolName",
+  "vendor": "Company",
+  "url": "https://example.com/cli",
+  "description": "Short one-line description under 140 characters.",
+  "features": ["🧠 Agentic loop", "🔌 Multi-provider", "🛠 MCP"]
+}
 ```
+
+## 📂 Categories
+
+Pick the single category that best matches the tool's primary role:
+
+- `coding-agents` — Interactive terminal coding agents and harnesses
+- `orchestrators` — Multi-agent terminal orchestrators, tmux/worktree managers, and multiplexers
+- `monitoring-companions` — Token/cost monitors, session viewers, config managers, and sidecar TUIs
+- `local-llm-tuis` — Keyboard-first terminal chat and model management TUIs (Ollama, llama.cpp, etc.)
+- `control-planes` — Open-source desktop, web, or native terminal workspaces built specifically to orchestrate CLI/TUI coding agents
 
 ## ✅ Guidelines
 
-### Position
-- Insert the row in the correct position, **sorted by ⭐ stars descending**.
-- Update the `#` column numbering for all subsequent rows.
+### Star Threshold
+- GitHub-backed entries appear in `README.md` once the repository reaches **100+ ⭐**.
+- Entries below 100 stars may still be tracked in `data/tuis.json` and will appear automatically once they cross the threshold.
+- Live star counts and primary languages are fetched automatically from the GitHub API.
 
 ### Description
-- Keep it to **one line**, ideally under 100 characters.
-- Start with a capital letter, end with a period.
-- Focus on what makes it unique among AI coding TUIs.
+- Keep it to **one concise sentence** (under 140 characters).
+- Start with a capital letter and end with a period.
+- Focus on what makes the tool distinct; avoid marketing fluff.
 
 ### Features
-- List **3 to 6 key features** using `·` (middle dot, `U+00B7`) as separator.
-- Start each feature with an emoji for visual scannability.
-- Common emoji ideas:
-  - 🧠 agentic / autonomous / reasoning
-  - 🦀 Rust · ⚡ Go · 🐍 Python · ☕ Java · 📜 TypeScript
-  - 🔌 multi-provider · 🔒 local / private · 🏠 local-first
-  - 🛠 MCP / tools · 📝 diffs · 🌳 git
-  - ⚡ fast / performance · 🪶 lightweight
-  - 🖥 TUI · 🎨 beautiful UI · 📊 dashboard
-  - 🤖 multi-agent · 🐝 swarm · 🤝 collaboration
-  - 📋 planning · 🧪 testing
-
-### Stars
-- Get the star count from the GitHub API:
-  ```
-  https://api.github.com/repos/owner/repo
-  ```
-- Use the `stargazers_count` field.
-- Format large numbers as `178k`, `7.7k`, etc. (round to 1 decimal for thousands).
-- Numbers under 1000: use exact count.
-
-### Language
-- Use the primary programming language as shown on GitHub.
-- Use `—` if not applicable.
+- Provide **2 to 6 short tags**, each starting with an emoji for quick scanning (e.g. `🧠`, `🦀`, `⚡`, `🐍`, `📜`, `🔌`, `🛠`, `🪟`, `🌲`, `💰`, `👁`, `🖥`).
 
 ### What qualifies
-A tool must:
-1. Be an **AI-powered coding assistant** that helps write, edit, or understand code
-2. Have a **TUI (Terminal User Interface)** — not just CLI arguments, but an interactive text-based UI
-3. Be **publicly available** (open source or free tier)
-4. Be actively maintained or have significant community adoption
+1. Actively maintained (not archived) and publicly available.
+2. Fits one of the five open-source categories above (or `commercial` for notable closed-source terminal coding agents).
+3. For TUI categories (`coding-agents`, `orchestrators`, `monitoring-companions`, `local-llm-tuis`), provides an interactive terminal UI — not just one-shot CLI flags or an IDE-only plugin.
 
 ### What does NOT qualify
-- IDE plugins (VSCode, IntelliJ, etc.)
-- Web-based tools (browser-only)
-- Pure CLI tools without a TUI (one-shot commands)
-- General-purpose AI chatbots without coding focus
-
-## 📬 Submitting
-
-1. Ensure your changes follow the format exactly.
-2. Test that links work by previewing the markdown.
-3. Open a PR with a descriptive title like: `Add MyTUI - 150 ⭐`
-4. In the PR body, include a link to the repo and mention why it belongs on the list.
+- Archived or deleted repositories.
+- IDE-only plugins (VS Code, JetBrains, etc.) without a terminal interface.
+- Prompt collections, skill packs, or generic dotfiles.
 
 Thank you! 🎉

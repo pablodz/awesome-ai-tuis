@@ -1,1329 +1,2149 @@
 {
   "tuis": [
     {
-      "description": {
-        "en": "The open source coding agent."
-      },
-      "features": {
-        "en": [
-          "🧠 Plan/Implement modes",
-          "🎨 TUI-first",
-          "🔌 Multi-provider",
-          "📝 Inline diff editing",
-          "🗂 File-aware context",
-          "⚡ Terminal-native"
-        ]
-      },
-      "language": "TypeScript",
+      "repo": "anomalyco/opencode",
       "name": "OpenCode",
-      "repo": "anomalyco/opencode"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "The open source coding agent.",
+      "features": [
+        "🧠 Plan/Implement modes",
+        "🎨 TUI-first",
+        "🔌 Multi-provider",
+        "📝 Inline diff editing",
+        "🗂 File-aware context",
+        "⚡ Terminal-native"
+      ]
     },
     {
-      "description": {
-        "en": "Anthropic's agentic coding tool that lives in your terminal."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic loop",
-          "📚 Codebase understanding",
-          "🌳 Git workflows",
-          "🛠 MCP tools",
-          "🤝 Sub-agents",
-          "💬 Natural language"
-        ]
-      },
-      "language": "Python",
+      "repo": "anthropics/claude-code",
       "name": "Claude Code",
-      "repo": "anthropics/claude-code"
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Anthropic's agentic coding tool that lives in your terminal.",
+      "features": [
+        "🧠 Agentic loop",
+        "📚 Codebase understanding",
+        "🌳 Git workflows",
+        "🛠 MCP tools",
+        "🤝 Sub-agents",
+        "💬 Natural language"
+      ]
     },
     {
-      "description": {
-        "en": "Google's AI agent with Gemini in your terminal."
-      },
-      "features": {
-        "en": [
-          "🌟 Gemini powered",
-          "🛠 MCP client/server",
-          "🔓 Open source",
-          "🧩 Multi-tool orchestration",
-          "⚡ Fast startup"
-        ]
-      },
-      "language": "TypeScript",
+      "repo": "google-gemini/gemini-cli",
       "name": "Gemini CLI",
-      "repo": "google-gemini/gemini-cli"
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Google's AI agent with Gemini in your terminal.",
+      "features": [
+        "🌟 Gemini powered",
+        "🛠 MCP client/server",
+        "🔓 Open source",
+        "🧩 Multi-tool orchestration",
+        "⚡ Fast startup"
+      ]
     },
     {
-      "description": {
-        "en": "OpenAI's lightweight coding agent for the terminal."
-      },
-      "features": {
-        "en": [
-          "🪶 Lightweight binary",
-          "🦀 Rust-powered",
-          "🔌 OpenAI models",
-          "🔒 Sandboxed exec",
-          "⚡ Fast & snappy"
-        ]
-      },
-      "language": "Rust",
+      "repo": "openai/codex",
       "name": "Codex",
-      "repo": "openai/codex"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "OpenAI's lightweight coding agent for the terminal.",
+      "features": [
+        "🪶 Lightweight binary",
+        "🦀 Rust-powered",
+        "🔌 OpenAI models",
+        "🔒 Sandboxed exec",
+        "⚡ Fast & snappy"
+      ]
     },
     {
-      "description": {
-        "en": "Coding agent for open models (DeepSeek, Kimi, Qwen)."
-      },
-      "features": {
-        "en": [
-          "🧠 ReAct agent",
-          "🦀 Rust",
-          "🏠 Local-first",
-          "🌍 Open models",
-          "🛠 Rich tool set"
-        ]
-      },
-      "language": "Rust",
+      "repo": "openinterpreter/openinterpreter",
       "name": "Open Interpreter",
-      "repo": "openinterpreter/openinterpreter"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Coding agent for open models (DeepSeek, Kimi, Qwen).",
+      "features": [
+        "🧠 ReAct agent",
+        "🦀 Rust",
+        "🏠 Local-first",
+        "🌍 Open models",
+        "🛠 Rich tool set"
+      ]
     },
     {
-      "description": {
-        "en": "AI pair programming in your terminal."
-      },
-      "features": {
-        "en": [
-          "🤝 Pair programming",
-          "🧠 Multi-model (GPT, Claude, Gemini)",
-          "🌳 Git-aware diffs",
-          "🗺 Map-reduce context",
-          "🎙 Voice coding"
-        ]
-      },
-      "language": "Python",
+      "repo": "Aider-AI/aider",
       "name": "Aider",
-      "repo": "Aider-AI/aider"
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "AI pair programming in your terminal.",
+      "features": [
+        "🤝 Pair programming",
+        "🧠 Multi-model (GPT, Claude, Gemini)",
+        "🌳 Git-aware diffs",
+        "🗺 Map-reduce context",
+        "🎙 Voice coding"
+      ]
     },
     {
-      "description": {
-        "en": "GitHub Copilot agent in your terminal."
-      },
-      "features": {
-        "en": [
-          "🐙 GitHub native",
-          "💻 Shell commands",
-          "📝 Code explanations",
-          "🔗 `gh` CLI integration"
-        ]
-      },
-      "language": "Shell",
+      "repo": "github/copilot-cli",
       "name": "Copilot CLI",
-      "repo": "github/copilot-cli"
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "GitHub Copilot agent in your terminal.",
+      "features": [
+        "🐙 GitHub native",
+        "💻 Shell commands",
+        "📝 Code explanations",
+        "🔗 `gh` CLI integration"
+      ]
     },
     {
-      "description": {
-        "en": "Glamourous agentic coding for all. The Charm terminal AI assistant."
-      },
-      "features": {
-        "en": [
-          "💘 Glamourous TUI",
-          "🧠 Agentic loop",
-          "🔌 Multi-provider",
-          "🛠 MCP & LSP",
-          "🪝 Hooks system",
-          "⚡ Bubble Tea (Go)"
-        ]
-      },
-      "language": "Go",
+      "repo": "charmbracelet/crush",
       "name": "Crush",
-      "repo": "charmbracelet/crush"
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Glamourous agentic coding for all. The Charm terminal AI assistant.",
+      "features": [
+        "💘 Glamourous TUI",
+        "🧠 Agentic loop",
+        "🔌 Multi-provider",
+        "🛠 MCP & LSP",
+        "🪝 Hooks system",
+        "⚡ Bubble Tea (Go)"
+      ]
     },
     {
-      "description": {
-        "en": "Coding Agent Harness."
-      },
-      "features": {
-        "en": [
-          "🐝 Swarm mode",
-          "🎛 Multi-provider (Claude, OpenAI)",
-          "🛠 MCP",
-          "🦀 Rust",
-          "⚙ Agent harness"
-        ]
-      },
-      "language": "Rust",
+      "repo": "1jehuang/jcode",
       "name": "JCode",
-      "repo": "1jehuang/jcode"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Coding Agent Harness.",
+      "features": [
+        "🐝 Swarm mode",
+        "🎛 Multi-provider (Claude, OpenAI)",
+        "🛠 MCP",
+        "🦀 Rust",
+        "⚙ Agent harness"
+      ]
     },
     {
-      "description": {
-        "en": "Visible multi-agent CLI workspace for mixing AI coding agents."
-      },
-      "features": {
-        "en": [
-          "🤖 Multi-agent",
-          "🖥 Tmux workspace",
-          "🔄 Agent mixing",
-          "👁 Visible execution"
-        ]
-      },
-      "language": "Python",
+      "repo": "SeemSeam/claude_codex_bridge",
       "name": "Claude Codex Bridge",
-      "repo": "SeemSeam/claude_codex_bridge"
+      "category": "orchestrators",
+      "language": "Python",
+      "description": "Visible multi-agent CLI workspace for mixing AI coding agents.",
+      "features": [
+        "🤖 Multi-agent",
+        "🖥 Tmux workspace",
+        "🔄 Agent mixing",
+        "👁 Visible execution"
+      ]
     },
     {
-      "description": {
-        "en": "TUI/CLI config manager for agentic harnesses."
-      },
-      "features": {
-        "en": [
-          "⚙ Config manager",
-          "🔌 Multi-harness (Claude, OpenCode, Copilot)",
-          "🛠 MCP",
-          "🦀 Rust"
-        ]
-      },
-      "language": "Rust",
+      "repo": "neiii/bridle",
       "name": "Bridle",
-      "repo": "neiii/bridle"
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "TUI/CLI config manager for agentic harnesses.",
+      "features": [
+        "⚙ Config manager",
+        "🔌 Multi-harness (Claude, OpenCode, Copilot)",
+        "🛠 MCP",
+        "🦀 Rust"
+      ]
     },
     {
-      "description": {
-        "en": "Let AI agents message, watch, and spawn each other across terminals."
-      },
-      "features": {
-        "en": [
-          "💬 Agent communication",
-          "🔄 Cross-terminal",
-          "🧠 Multi-agent orchestration",
-          "🦀 Rust"
-        ]
-      },
-      "language": "Rust",
+      "repo": "aannoo/hcom",
       "name": "HCom",
-      "repo": "aannoo/hcom"
-    },
-    {
-      "description": {
-        "en": "Noise-canceling context & long-term memory for AI agents."
-      },
-      "features": {
-        "en": [
-          "🧹 Context distillation",
-          "💾 Long-term memory",
-          "💰 Token savings",
-          "🦀 Rust"
-        ]
-      },
+      "category": "orchestrators",
       "language": "Rust",
-      "name": "Omni",
-      "repo": "fajarhide/omni"
+      "description": "Let AI agents message, watch, and spawn each other across terminals.",
+      "features": [
+        "💬 Agent communication",
+        "🔄 Cross-terminal",
+        "🧠 Multi-agent orchestration",
+        "🦀 Rust"
+      ]
     },
     {
-      "description": {
-        "en": "Mission control for parallel AI coding agents."
-      },
-      "features": {
-        "en": [
-          "🎛 Parallel agents",
-          "🖥 Orchestration",
-          "🔌 Multi-provider",
-          "📊 Dashboard"
-        ]
-      },
-      "language": "—",
+      "repo": "fajarhide/contexere",
+      "name": "Contexere",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "Unified skills, API keys, and long-term memory manager for AI agents (formerly Omni).",
+      "features": [
+        "🧹 Context distillation",
+        "💾 Long-term memory",
+        "💰 Token savings",
+        "🦀 Rust"
+      ]
+    },
+    {
+      "repo": "lanes-sh/app",
       "name": "Lanes",
-      "repo": "lanes-sh/app"
-    },
-    {
-      "description": {
-        "en": "AI terminal assistant for any OpenAI-compatible API."
-      },
-      "features": {
-        "en": [
-          "🦙 Ollama/LM Studio support",
-          "💬 Interactive chat TUI",
-          "⚡ Streaming",
-          "🔌 OpenAI-compatible"
-        ]
-      },
-      "language": "Go",
-      "name": "LlamaTerm",
-      "repo": "adammpkins/llama-terminal-completion"
-    },
-    {
-      "description": {
-        "en": "Multi-provider assistant & session monitor with TUI dashboard."
-      },
-      "features": {
-        "en": [
-          "📊 Token/cost tracking",
-          "🔄 Multi-account",
-          "👁 Session monitoring",
-          "🖥 VS Code + terminal"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "Sidekick",
-      "repo": "cesarandreslopez/sidekick-agent-hub"
-    },
-    {
-      "description": {
-        "en": "Free open-source AI developer assistant for the terminal."
-      },
-      "features": {
-        "en": [
-          "🧠 LLM code gen",
-          "📂 Project context",
-          "🌳 Git ops",
-          "🖥 CLI/TUI hybrid"
-        ]
-      },
-      "language": "Python",
-      "name": "JrDev",
-      "repo": "presstab/jrdev"
-    },
-    {
-      "description": {
-        "en": "AI programming assistant inspired by Claude Code & Minicode."
-      },
-      "features": {
-        "en": [
-          "☕ Java",
-          "🛠 MCP",
-          "🧩 Skills system",
-          "🖥 Terminal TUI"
-        ]
-      },
-      "language": "Java",
-      "name": "CodeAuto",
-      "repo": "Yulin-Bi/CodeAuto"
-    },
-    {
-      "description": {
-        "en": "Parallel AI coding assistants in the terminal."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🔀 Parallel agents",
-          "🪟 Tmux integration",
-          "⚡ Fast TUI"
-        ]
-      },
-      "language": "Rust",
-      "name": "Orchestra",
-      "repo": "humanunsupervised/orchestra"
-    },
-    {
-      "description": {
-        "en": "AI terminal assistant with multi-provider LLM support."
-      },
-      "features": {
-        "en": [
-          "⚡ Go",
-          "🔌 Multi-provider",
-          "🛠 Built-in tools",
-          "📚 Skills for workflows"
-        ]
-      },
-      "language": "Go",
-      "name": "Raijin",
-      "repo": "francescoalemanno/raijin-mono"
-    },
-    {
-      "description": {
-        "en": "Always-on local AI assistant & coding agent."
-      },
-      "features": {
-        "en": [
-          "🏠 Local-first",
-          "📱 Telegram TUI",
-          "🛠 MCP",
-          "📅 Scheduled tasks",
-          "🧠 Sub-agents"
-        ]
-      },
-      "language": "Go",
-      "name": "MatrixClaw",
-      "repo": "Suren878/matrixclaw"
-    },
-    {
-      "description": {
-        "en": "Multi-agent coding assistant with planning & testing."
-      },
-      "features": {
-        "en": [
-          "🤖 Multi-agent",
-          "📋 Plan/Code/Test",
-          "🎛 Model selection",
-          "🖥 Bubble Tea TUI"
-        ]
-      },
-      "language": "Go",
-      "name": "Spettro",
-      "repo": "cesp99/spettro"
-    },
-    {
-      "description": {
-        "en": "Blazingly fast, privacy-first TUI coding assistant."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🔒 Local LLMs",
-          "🪶 Memory-efficient",
-          "🏠 Privacy-first"
-        ]
-      },
-      "language": "Rust",
-      "name": "Crustly",
-      "repo": "jyjeanne/crustly"
-    },
-    {
-      "description": {
-        "en": "Powerful terminal coding assistant with interactive TUI."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "💬 Chat",
-          "⚡ Code exec",
-          "📁 File manipulation",
-          "🎨 Beautiful UI"
-        ]
-      },
-      "language": "Rust",
-      "name": "Rust TUI Coder",
-      "repo": "Ammar-Alnagar/Rust-TUI-Coder"
-    },
-    {
-      "description": {
-        "en": "Agentic loop AI coding assistant with terminal TUI."
-      },
-      "features": {
-        "en": [
-          "🔁 Agentic loop",
-          "🛠 Tool calls",
-          "🛡 Guardrails",
-          "⏰ Reminders"
-        ]
-      },
-      "language": "Go",
-      "name": "Bitcode",
-      "repo": "sazid/bitcode"
-    },
-    {
-      "description": {
-        "en": "Local-first TUI coding assistant adapted from OpenCode."
-      },
-      "features": {
-        "en": [
-          "🏠 Local-first",
-          "☁ Zero cloud deps",
-          "🔌 Multi-provider",
-          "🧠 Working memory"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "OpenZeroCode",
-      "repo": "arborlogic/openzerocode"
-    },
-    {
-      "description": {
-        "en": "Terminal UI for monitoring AI coding agents — htop for AI agents."
-      },
-      "features": {
-        "en": [
-          "📊 Agent monitoring",
-          "🔍 Claude Code/Codex/Antigravity",
-          "📈 Live stats"
-        ]
-      },
-      "language": "Python",
-      "name": "Agentop",
-      "repo": "dadwadw233/agentop"
-    },
-    {
-      "description": {
-        "en": "Multi-model consensus coding assistant for your terminal."
-      },
-      "features": {
-        "en": [
-          "🤝 Model consensus",
-          "🔌 Multi-model",
-          "🖥 Terminal TUI"
-        ]
-      },
-      "language": "Go",
-      "name": "PolyCode",
-      "repo": "izzoa/polycode"
-    },
-    {
-      "description": {
-        "en": "AI coding assistant with multi-provider support & web dashboard."
-      },
-      "features": {
-        "en": [
-          "🖥 Web dashboard",
-          "📸 Screenshot analysis",
-          "🔌 Multi-provider",
-          "🎛 TUI"
-        ]
-      },
-      "language": "Go",
-      "name": "Talon",
-      "repo": "ChxisB/Talon"
-    },
-    {
-      "description": {
-        "en": "The coding agent that learns your coding taste."
-      },
-      "features": {
-        "en": [
-          "🧠 Taste learning",
-          "🔌 Multi-model",
-          "🎛 Slash commands",
-          "💾 Checkpoints & forks",
-          "🤝 Team sharing",
-          "🖥 Terminal TUI"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "Command Code",
-      "repo": "CommandCodeAI/command-code"
-    },
-    {
-      "description": {
-        "en": "Extensible on-machine AI agent that writes, edits, and tests code with any LLM."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🦀 Rust",
-          "🔌 Multi-provider",
-          "🛠 MCP & extensions",
-          "🏠 On-machine"
-        ]
-      },
-      "language": "Rust",
-      "name": "Goose",
-      "repo": "aaif-goose/goose"
-    },
-    {
-      "description": {
-        "en": "Alibaba's open-source terminal coding agent tuned for Qwen-Coder models."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "📜 TypeScript",
-          "🔌 Multi-provider",
-          "🛠 MCP",
-          "🤝 Sub-agents"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "Qwen Code",
-      "repo": "QwenLM/qwen-code"
-    },
-    {
-      "description": {
-        "en": "Terminal AI agent for large, multi-file tasks with a cumulative diff sandbox."
-      },
-      "features": {
-        "en": [
-          "📋 Planning",
-          "📝 Diff sandbox",
-          "🧠 Agentic",
-          "⚡ Go",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Go",
-      "name": "Plandex",
-      "repo": "plandex-ai/plandex"
-    },
-    {
-      "description": {
-        "en": "AI pair programmer in the terminal supporting 300+ models."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🧠 Agentic",
-          "🔌 300+ models",
-          "🛠 MCP",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Rust",
-      "name": "Forge",
-      "repo": "tailcallhq/forgecode"
-    },
-    {
-      "description": {
-        "en": "AWS's agentic chat coding experience for the terminal."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🦀 Rust",
-          "🛠 MCP & tools",
-          "🖥 TUI",
-          "☁ AWS"
-        ]
-      },
-      "language": "Rust",
-      "name": "Amazon Q Developer CLI",
-      "repo": "aws/amazon-q-developer-cli"
-    },
-    {
-      "description": {
-        "en": "Moonshot's terminal AI agent for coding and shell ops with a built-in shell mode."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🐍 Python",
-          "🐚 Shell mode",
-          "🛠 MCP",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Python",
-      "name": "Kimi CLI",
-      "repo": "MoonshotAI/kimi-cli"
-    },
-    {
-      "description": {
-        "en": "Terminal coding agent for xAI's Grok with subagents and web/X search."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "📜 TypeScript",
-          "🤝 Sub-agents",
-          "🛠 MCP",
-          "🔎 Web/X search"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "Grok CLI",
-      "repo": "superagent-ai/grok-cli"
-    },
-    {
-      "description": {
-        "en": "ByteDance's modular, research-friendly coding agent with an interactive CLI."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🐍 Python",
-          "🔌 Multi-provider",
-          "🛠 MCP",
-          "🧪 Research-friendly"
-        ]
-      },
-      "language": "Python",
-      "name": "Trae Agent",
-      "repo": "bytedance/trae-agent"
-    },
-    {
-      "description": {
-        "en": "Multi-model terminal coding agent with @mention expert consultation and subagents."
-      },
-      "features": {
-        "en": [
-          "🤖 Multi-agent",
-          "📜 TypeScript",
-          "🔌 Multi-provider",
-          "🛠 MCP",
-          "🎨 Beautiful UI"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "Kode",
-      "repo": "shareAI-lab/Kode-CLI"
-    },
-    {
-      "description": {
-        "en": "Open-source autonomous coding agent with a model-agnostic interactive terminal CLI."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🐍 Python",
-          "🖥 TUI",
-          "🔌 Multi-provider",
-          "🛠 MCP"
-        ]
-      },
-      "language": "Python",
-      "name": "OpenHands",
-      "repo": "OpenHands/OpenHands"
-    },
-    {
-      "description": {
-        "en": "Local-first terminal agent that writes code, runs the shell, and browses the web."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🐍 Python",
-          "🏠 Local-first",
-          "🛠 Tools & shell",
-          "🔌 Multi-provider"
-        ]
-      },
-      "language": "Python",
-      "name": "gptme",
-      "repo": "gptme/gptme"
-    },
-    {
-      "description": {
-        "en": "Zero-telemetry terminal coding agent that swaps models mid-conversation."
-      },
-      "features": {
-        "en": [
-          "🔒 Zero telemetry",
-          "📜 TypeScript",
-          "🔌 Multi-provider",
-          "🛠 MCP",
-          "🖥 TUI"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "Octofriend",
-      "repo": "synthetic-lab/octofriend"
-    },
-    {
-      "description": {
-        "en": "Augment's agentic CLI with a full-screen TUI and whole-codebase context."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🖥 Full-screen TUI",
-          "📚 Codebase context",
-          "🛠 MCP",
-          "📝 Diffs"
-        ]
-      },
-      "language": "Shell",
-      "name": "Auggie CLI",
-      "repo": "augmentcode/auggie"
-    },
-    {
-      "description": {
-        "en": "Factory's Droid agent: a full-screen terminal TUI plus headless mode."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "🖥 TUI",
-          "📝 Diffs",
-          "🛠 MCP",
-          "🤖 Droid agent"
-        ]
-      },
+      "category": "control-planes",
       "language": "—",
+      "description": "Agentic desktop workspace for running parallel CLI coding agents across worktrees and lanes.",
+      "features": [
+        "🎛 Parallel agents",
+        "🖥 Orchestration",
+        "🔌 Multi-provider",
+        "📊 Dashboard"
+      ]
+    },
+    {
+      "repo": "adammpkins/llama-terminal-completion",
+      "name": "LlamaTerm",
+      "category": "local-llm-tuis",
+      "language": "Go",
+      "description": "AI terminal assistant for any OpenAI-compatible API.",
+      "features": [
+        "🦙 Ollama/LM Studio support",
+        "💬 Interactive chat TUI",
+        "⚡ Streaming",
+        "🔌 OpenAI-compatible"
+      ]
+    },
+    {
+      "repo": "cesarandreslopez/sidekick-agent-hub",
+      "name": "Sidekick",
+      "category": "monitoring-companions",
+      "language": "TypeScript",
+      "description": "Multi-provider assistant & session monitor with TUI dashboard.",
+      "features": [
+        "📊 Token/cost tracking",
+        "🔄 Multi-account",
+        "👁 Session monitoring",
+        "🖥 VS Code + terminal"
+      ]
+    },
+    {
+      "repo": "presstab/jrdev",
+      "name": "JrDev",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Free open-source AI developer assistant for the terminal.",
+      "features": [
+        "🧠 LLM code gen",
+        "📂 Project context",
+        "🌳 Git ops",
+        "🖥 CLI/TUI hybrid"
+      ]
+    },
+    {
+      "repo": "Yulin-Bi/CodeAuto",
+      "name": "CodeAuto",
+      "category": "coding-agents",
+      "language": "Java",
+      "description": "AI programming assistant inspired by Claude Code & Minicode.",
+      "features": [
+        "☕ Java",
+        "🛠 MCP",
+        "🧩 Skills system",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "humanunsupervised/orchestra",
+      "name": "Orchestra",
+      "category": "orchestrators",
+      "language": "Rust",
+      "description": "Parallel AI coding assistants in the terminal.",
+      "features": [
+        "🦀 Rust",
+        "🔀 Parallel agents",
+        "🪟 Tmux integration",
+        "⚡ Fast TUI"
+      ]
+    },
+    {
+      "repo": "Suren878/matrixclaw",
+      "name": "MatrixClaw",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Always-on local AI assistant & coding agent.",
+      "features": [
+        "🏠 Local-first",
+        "📱 Telegram TUI",
+        "🛠 MCP",
+        "📅 Scheduled tasks",
+        "🧠 Sub-agents"
+      ]
+    },
+    {
+      "repo": "eyed-labs/spettro",
+      "name": "Spettro",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Multi-agent coding assistant with planning & testing.",
+      "features": [
+        "🤖 Multi-agent",
+        "📋 Plan/Code/Test",
+        "🎛 Model selection",
+        "🖥 Bubble Tea TUI"
+      ]
+    },
+    {
+      "repo": "jyjeanne/crustly",
+      "name": "Crustly",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Blazingly fast, privacy-first TUI coding assistant.",
+      "features": [
+        "🦀 Rust",
+        "🔒 Local LLMs",
+        "🪶 Memory-efficient",
+        "🏠 Privacy-first"
+      ]
+    },
+    {
+      "repo": "sazid/bitcode",
+      "name": "Bitcode",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Agentic loop AI coding assistant with terminal TUI.",
+      "features": [
+        "🔁 Agentic loop",
+        "🛠 Tool calls",
+        "🛡 Guardrails",
+        "⏰ Reminders"
+      ]
+    },
+    {
+      "repo": "arborlogic/openzerocode",
+      "name": "OpenZeroCode",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Local-first TUI coding assistant adapted from OpenCode.",
+      "features": [
+        "🏠 Local-first",
+        "☁ Zero cloud deps",
+        "🔌 Multi-provider",
+        "🧠 Working memory"
+      ]
+    },
+    {
+      "repo": "dadwadw233/agentop",
+      "name": "Agentop",
+      "category": "monitoring-companions",
+      "language": "Python",
+      "description": "Terminal UI for monitoring AI coding agents — htop for AI agents.",
+      "features": [
+        "📊 Agent monitoring",
+        "🔍 Claude Code/Codex/Antigravity",
+        "📈 Live stats"
+      ]
+    },
+    {
+      "repo": "izzoa/polycode",
+      "name": "PolyCode",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Multi-model consensus coding assistant for your terminal.",
+      "features": [
+        "🤝 Model consensus",
+        "🔌 Multi-model",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "CommandCodeAI/command-code",
+      "name": "Command Code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "The coding agent that learns your coding taste.",
+      "features": [
+        "🧠 Taste learning",
+        "🔌 Multi-model",
+        "🎛 Slash commands",
+        "💾 Checkpoints & forks",
+        "🤝 Team sharing",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "aaif-goose/goose",
+      "name": "Goose",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Extensible on-machine AI agent that writes, edits, and tests code with any LLM.",
+      "features": [
+        "🧠 Agentic",
+        "🦀 Rust",
+        "🔌 Multi-provider",
+        "🛠 MCP & extensions",
+        "🏠 On-machine"
+      ]
+    },
+    {
+      "repo": "QwenLM/qwen-code",
+      "name": "Qwen Code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Alibaba's open-source terminal coding agent tuned for Qwen-Coder models.",
+      "features": [
+        "🧠 Agentic",
+        "📜 TypeScript",
+        "🔌 Multi-provider",
+        "🛠 MCP",
+        "🤝 Sub-agents"
+      ]
+    },
+    {
+      "repo": "plandex-ai/plandex",
+      "name": "Plandex",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Terminal AI agent for large, multi-file tasks with a cumulative diff sandbox.",
+      "features": [
+        "📋 Planning",
+        "📝 Diff sandbox",
+        "🧠 Agentic",
+        "⚡ Go",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "tailcallhq/forgecode",
+      "name": "Forge",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "AI pair programmer in the terminal supporting 300+ models.",
+      "features": [
+        "🦀 Rust",
+        "🧠 Agentic",
+        "🔌 300+ models",
+        "🛠 MCP",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "aws/amazon-q-developer-cli",
+      "name": "Amazon Q Developer CLI",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "AWS's agentic chat coding experience for the terminal.",
+      "features": [
+        "🧠 Agentic",
+        "🦀 Rust",
+        "🛠 MCP & tools",
+        "🖥 TUI",
+        "☁ AWS"
+      ]
+    },
+    {
+      "repo": "superagent-ai/grok-cli",
+      "name": "Grok CLI",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Terminal coding agent for xAI's Grok with subagents and web/X search.",
+      "features": [
+        "🧠 Agentic",
+        "📜 TypeScript",
+        "🤝 Sub-agents",
+        "🛠 MCP",
+        "🔎 Web/X search"
+      ]
+    },
+    {
+      "repo": "bytedance/trae-agent",
+      "name": "Trae Agent",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "ByteDance's modular, research-friendly coding agent with an interactive CLI.",
+      "features": [
+        "🧠 Agentic",
+        "🐍 Python",
+        "🔌 Multi-provider",
+        "🛠 MCP",
+        "🧪 Research-friendly"
+      ]
+    },
+    {
+      "repo": "shareAI-lab/Kode-CLI",
+      "name": "Kode",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Multi-model terminal coding agent with @mention expert consultation and subagents.",
+      "features": [
+        "🤖 Multi-agent",
+        "📜 TypeScript",
+        "🔌 Multi-provider",
+        "🛠 MCP",
+        "🎨 Beautiful UI"
+      ]
+    },
+    {
+      "repo": "OpenHands/OpenHands",
+      "name": "OpenHands",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Open-source autonomous coding agent with a model-agnostic interactive terminal CLI.",
+      "features": [
+        "🧠 Agentic",
+        "🐍 Python",
+        "🖥 TUI",
+        "🔌 Multi-provider",
+        "🛠 MCP"
+      ]
+    },
+    {
+      "repo": "gptme/gptme",
+      "name": "gptme",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Local-first terminal agent that writes code, runs the shell, and browses the web.",
+      "features": [
+        "🧠 Agentic",
+        "🐍 Python",
+        "🏠 Local-first",
+        "🛠 Tools & shell",
+        "🔌 Multi-provider"
+      ]
+    },
+    {
+      "repo": "synthetic-lab/octofriend",
+      "name": "Octofriend",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Zero-telemetry terminal coding agent that swaps models mid-conversation.",
+      "features": [
+        "🔒 Zero telemetry",
+        "📜 TypeScript",
+        "🔌 Multi-provider",
+        "🛠 MCP",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "augmentcode/auggie",
+      "name": "Auggie CLI",
+      "category": "coding-agents",
+      "language": "Shell",
+      "description": "Augment's agentic CLI with a full-screen TUI and whole-codebase context.",
+      "features": [
+        "🧠 Agentic",
+        "🖥 Full-screen TUI",
+        "📚 Codebase context",
+        "🛠 MCP",
+        "📝 Diffs"
+      ]
+    },
+    {
+      "repo": "Factory-AI/factory",
       "name": "Factory Droid",
-      "repo": "Factory-AI/factory"
+      "category": "coding-agents",
+      "language": "—",
+      "description": "Factory's Droid agent: a full-screen terminal TUI plus headless mode.",
+      "features": [
+        "🧠 Agentic",
+        "🖥 TUI",
+        "📝 Diffs",
+        "🛠 MCP",
+        "🤖 Droid agent"
+      ]
     },
     {
-      "description": {
-        "en": "Community-built local-first coding agent for your terminal."
-      },
-      "features": {
-        "en": [
-          "🏠 Local-first",
-          "📜 TypeScript",
-          "🔌 Multi-provider",
-          "🧠 Agentic",
-          "🖥 TUI"
-        ]
-      },
-      "language": "TypeScript",
+      "repo": "Nano-Collective/nanocoder",
       "name": "Nanocoder",
-      "repo": "Nano-Collective/nanocoder"
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Community-built local-first coding agent for your terminal.",
+      "features": [
+        "🏠 Local-first",
+        "📜 TypeScript",
+        "🔌 Multi-provider",
+        "🧠 Agentic",
+        "🖥 TUI"
+      ]
     },
     {
-      "description": {
-        "en": "AI agent toolkit with a unified LLM API, agent loop, and coding-agent TUI."
-      },
-      "features": {
-        "en": [
-          "🧠 Agent loop",
-          "📜 TypeScript",
-          "🔌 Unified LLM API",
-          "🛠 Tools",
-          "🖥 TUI"
-        ]
-      },
-      "language": "TypeScript",
+      "repo": "earendil-works/pi",
       "name": "Pi",
-      "repo": "earendil-works/pi"
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "AI agent toolkit with a unified LLM API, agent loop, and coding-agent TUI.",
+      "features": [
+        "🧠 Agent loop",
+        "📜 TypeScript",
+        "🔌 Unified LLM API",
+        "🛠 Tools",
+        "🖥 TUI"
+      ]
     },
     {
-      "description": {
-        "en": "Terminal coding agent with hash-anchored edits, LSP, subagents, and browser."
-      },
-      "features": {
-        "en": [
-          "🧠 Agentic",
-          "📜 TypeScript",
-          "🛠 MCP & LSP",
-          "🤝 Sub-agents",
-          "📝 Hash-anchored edits"
-        ]
-      },
-      "language": "TypeScript",
+      "repo": "can1357/oh-my-pi",
       "name": "oh-my-pi",
-      "repo": "can1357/oh-my-pi"
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Terminal coding agent with hash-anchored edits, LSP, subagents, and browser.",
+      "features": [
+        "🧠 Agentic",
+        "📜 TypeScript",
+        "🛠 MCP & LSP",
+        "🤝 Sub-agents",
+        "📝 Hash-anchored edits"
+      ]
     },
     {
-      "description": {
-        "en": "Autonomous coding agent with research, planning, and human-in-the-loop chat."
-      },
-      "features": {
-        "en": [
-          "📋 Planning",
-          "🐍 Python",
-          "🧠 Autonomous",
-          "🌳 Git",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Python",
+      "repo": "ai-christianson/RA.Aid",
       "name": "RA.Aid",
-      "repo": "ai-christianson/RA.Aid"
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Autonomous coding agent with research, planning, and human-in-the-loop chat.",
+      "features": [
+        "📋 Planning",
+        "🐍 Python",
+        "🧠 Autonomous",
+        "🌳 Git",
+        "🖥 TUI"
+      ]
     },
     {
-      "description": {
-        "en": "Clean-room Rust reimplementation of Claude Code with a rich TUI."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🧠 Agentic",
-          "🖥 Rich TUI",
-          "🔌 Multi-provider",
-          "🏠 Local"
-        ]
-      },
-      "language": "Rust",
+      "repo": "Kuberwastaken/claurst",
       "name": "Claurst",
-      "repo": "Kuberwastaken/claurst"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Clean-room Rust reimplementation of Claude Code with a rich TUI.",
+      "features": [
+        "🦀 Rust",
+        "🧠 Agentic",
+        "🖥 Rich TUI",
+        "🔌 Multi-provider",
+        "🏠 Local"
+      ]
     },
     {
-      "description": {
-        "en": "High-performance AI coding agent CLI in Rust with zero unsafe code."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "⚡ High-performance",
-          "🧠 Agentic",
-          "🛠 Tools",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Rust",
+      "repo": "Dicklesworthstone/pi_agent_rust",
       "name": "Pi Agent Rust",
-      "repo": "Dicklesworthstone/pi_agent_rust"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "High-performance AI coding agent CLI in Rust with zero unsafe code.",
+      "features": [
+        "🦀 Rust",
+        "⚡ High-performance",
+        "🧠 Agentic",
+        "🛠 Tools",
+        "🖥 TUI"
+      ]
     },
     {
-      "description": {
-        "en": "Lightweight low-memory coding agent in Rust with a crossterm TUI."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🪶 Low-memory",
-          "🔌 Multi-provider",
-          "🖥 TUI",
-          "⚡ Fast"
-        ]
-      },
-      "language": "Rust",
+      "repo": "gi-dellav/zerostack",
       "name": "Zerostack",
-      "repo": "gi-dellav/zerostack"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Lightweight low-memory coding agent in Rust with a crossterm TUI.",
+      "features": [
+        "🦀 Rust",
+        "🪶 Low-memory",
+        "🔌 Multi-provider",
+        "🖥 TUI",
+        "⚡ Fast"
+      ]
     },
     {
-      "description": {
-        "en": "Rust coding agent with chat, planning, and autonomous modes."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🧠 Agentic",
-          "📋 Planning",
-          "🖥 TUI",
-          "🛠 Tools"
-        ]
-      },
-      "language": "Rust",
+      "repo": "dhanji/g3",
       "name": "g3",
-      "repo": "dhanji/g3"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Rust coding agent with chat, planning, and autonomous modes.",
+      "features": [
+        "🦀 Rust",
+        "🧠 Agentic",
+        "📋 Planning",
+        "🖥 TUI",
+        "🛠 Tools"
+      ]
     },
     {
-      "description": {
-        "en": "TUI-first coding agent in Rust with vim editing and themes."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🖥 TUI",
-          "✏ Vim editing",
-          "🔌 Multi-provider",
-          "🛠 MCP"
-        ]
-      },
-      "language": "Rust",
+      "repo": "BrendanGraham14/steer",
       "name": "Steer",
-      "repo": "BrendanGraham14/steer"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "TUI-first coding agent in Rust with vim editing and themes.",
+      "features": [
+        "🦀 Rust",
+        "🖥 TUI",
+        "✏ Vim editing",
+        "🔌 Multi-provider",
+        "🛠 MCP"
+      ]
     },
     {
-      "description": {
-        "en": "Fast, Lua-scriptable AI coding agent for the terminal."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "📜 Lua-scriptable",
-          "🔌 Multi-provider",
-          "🧠 Agentic",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Rust",
+      "repo": "leonardcser/smelt",
       "name": "Smelt",
-      "repo": "leonardcser/smelt"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Fast, Lua-scriptable AI coding agent for the terminal.",
+      "features": [
+        "🦀 Rust",
+        "📜 Lua-scriptable",
+        "🔌 Multi-provider",
+        "🧠 Agentic",
+        "🖥 TUI"
+      ]
     },
     {
-      "description": {
-        "en": "Ratatui coding agent with fuzzy navigation and tmux task management."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🖥 Ratatui TUI",
-          "🛠 MCP",
-          "🪟 tmux tasks",
-          "🧠 Agentic"
-        ]
-      },
-      "language": "Rust",
+      "repo": "fortunto2/rust-code",
       "name": "rust-code",
-      "repo": "fortunto2/rust-code"
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Ratatui coding agent with fuzzy navigation and tmux task management.",
+      "features": [
+        "🦀 Rust",
+        "🖥 Ratatui TUI",
+        "🛠 MCP",
+        "🪟 tmux tasks",
+        "🧠 Agentic"
+      ]
     },
     {
-      "description": {
-        "en": "All-in-one LLM CLI with an interactive chat REPL and shell assistant."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "💬 Chat REPL",
-          "🔌 Multi-provider",
-          "🐚 Shell assistant",
-          "🛠 Function tools"
-        ]
-      },
-      "language": "Rust",
+      "repo": "sigoden/aichat",
       "name": "AIChat",
-      "repo": "sigoden/aichat"
+      "category": "local-llm-tuis",
+      "language": "Rust",
+      "description": "All-in-one LLM CLI with an interactive chat REPL and shell assistant.",
+      "features": [
+        "🦀 Rust",
+        "💬 Chat REPL",
+        "🔌 Multi-provider",
+        "🐚 Shell assistant",
+        "🛠 Function tools"
+      ]
     },
     {
-      "description": {
-        "en": "Terminal client for Ollama with persistent chats, tools, and MCP support."
-      },
-      "features": {
-        "en": [
-          "🐍 Python",
-          "🦙 Ollama-native",
-          "💬 Persistent chats",
-          "🛠 MCP",
-          "🖥 Textual TUI"
-        ]
-      },
-      "language": "Python",
+      "repo": "ggozad/oterm",
       "name": "oterm",
-      "repo": "ggozad/oterm"
+      "category": "local-llm-tuis",
+      "language": "Python",
+      "description": "Terminal client for Ollama with persistent chats, tools, and MCP support.",
+      "features": [
+        "🐍 Python",
+        "🦙 Ollama-native",
+        "💬 Persistent chats",
+        "🛠 MCP",
+        "🖥 Textual TUI"
+      ]
     },
     {
-      "description": {
-        "en": "Snappy, keyboard-centric terminal UI for chatting with local and cloud LLMs."
-      },
-      "features": {
-        "en": [
-          "🐍 Python",
-          "🖥 Keyboard-centric TUI",
-          "🔌 Multi-provider",
-          "🦙 Local models",
-          "🎨 Beautiful UI"
-        ]
-      },
-      "language": "Python",
+      "repo": "darrenburns/elia",
       "name": "Elia",
-      "repo": "darrenburns/elia"
+      "category": "local-llm-tuis",
+      "language": "Python",
+      "description": "Snappy, keyboard-centric terminal UI for chatting with local and cloud LLMs.",
+      "features": [
+        "🐍 Python",
+        "🖥 Keyboard-centric TUI",
+        "🔌 Multi-provider",
+        "🦙 Local models",
+        "🎨 Beautiful UI"
+      ]
     },
     {
-      "description": {
-        "en": "Rust TUI for chatting with LLMs including ChatGPT, llama.cpp, and Ollama."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🖥 TUI",
-          "🦙 Ollama/llama.cpp",
-          "💬 Chat",
-          "⚡ Streaming"
-        ]
-      },
-      "language": "Rust",
+      "repo": "pythops/tenere",
       "name": "Tenere",
-      "repo": "pythops/tenere"
+      "category": "local-llm-tuis",
+      "language": "Rust",
+      "description": "Rust TUI for chatting with LLMs including ChatGPT, llama.cpp, and Ollama.",
+      "features": [
+        "🦀 Rust",
+        "🖥 TUI",
+        "🦙 Ollama/llama.cpp",
+        "💬 Chat",
+        "⚡ Streaming"
+      ]
     },
     {
-      "description": {
-        "en": "Terminal UI to chat with LLMs across backends, with editor integrations."
-      },
-      "features": {
-        "en": [
-          "🦀 Rust",
-          "🖥 TUI",
-          "🦙 Ollama & local",
-          "✏ Editor integrations",
-          "💬 Chat"
-        ]
-      },
-      "language": "Rust",
+      "repo": "dustinblackman/oatmeal",
       "name": "Oatmeal",
-      "repo": "dustinblackman/oatmeal"
+      "category": "local-llm-tuis",
+      "language": "Rust",
+      "description": "Terminal UI to chat with LLMs across backends, with editor integrations.",
+      "features": [
+        "🦀 Rust",
+        "🖥 TUI",
+        "🦙 Ollama & local",
+        "✏ Editor integrations",
+        "💬 Chat"
+      ]
     },
     {
-      "description": {
-        "en": "Textual TUI for Ollama and other providers with chat and model management."
-      },
-      "features": {
-        "en": [
-          "🐍 Python",
-          "🦙 Ollama",
-          "🖥 Textual TUI",
-          "🔌 Multi-provider",
-          "🛠 Model management"
-        ]
-      },
-      "language": "Python",
+      "repo": "paulrobello/parllama",
       "name": "PAR LLAMA",
-      "repo": "paulrobello/parllama"
+      "category": "local-llm-tuis",
+      "language": "Python",
+      "description": "Textual TUI for Ollama and other providers with chat and model management.",
+      "features": [
+        "🐍 Python",
+        "🦙 Ollama",
+        "🖥 Textual TUI",
+        "🔌 Multi-provider",
+        "🛠 Model management"
+      ]
     },
     {
-      "description": {
-        "en": "Manage multiple Claude Code, Codex, and Aider agents in isolated tmux workspaces."
-      },
-      "features": {
-        "en": [
-          "🤖 Multi-agent",
-          "🪟 tmux sessions",
-          "🌲 Git worktrees",
-          "🖥 TUI",
-          "⚡ Go"
-        ]
-      },
-      "language": "Go",
+      "repo": "smtg-ai/claude-squad",
       "name": "Claude Squad",
-      "repo": "smtg-ai/claude-squad"
+      "category": "orchestrators",
+      "language": "Go",
+      "description": "Manage multiple Claude Code, Codex, and Aider agents in isolated tmux workspaces.",
+      "features": [
+        "🤖 Multi-agent",
+        "🪟 tmux sessions",
+        "🌲 Git worktrees",
+        "🖥 TUI",
+        "⚡ Go"
+      ]
     },
     {
-      "description": {
-        "en": "Real-time token, cost, and rate-limit monitor for Claude Code sessions."
-      },
-      "features": {
-        "en": [
-          "💰 Cost/usage",
-          "👁 Real-time",
-          "📊 Dashboard",
-          "🐍 Python",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Python",
+      "repo": "Maciek-roboblog/Claude-Code-Usage-Monitor",
       "name": "Claude Code Usage Monitor",
-      "repo": "Maciek-roboblog/Claude-Code-Usage-Monitor"
+      "category": "monitoring-companions",
+      "language": "Python",
+      "description": "Real-time token, cost, and rate-limit monitor for Claude Code sessions.",
+      "features": [
+        "💰 Cost/usage",
+        "👁 Real-time",
+        "📊 Dashboard",
+        "🐍 Python",
+        "🖥 TUI"
+      ]
     },
     {
-      "description": {
-        "en": "Htop-style TUI to monitor Claude Code and Codex sessions, tokens, and limits."
-      },
-      "features": {
-        "en": [
-          "👁 Monitoring",
-          "💰 Token tracking",
-          "📊 Dashboard",
-          "🦀 Rust",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Rust",
+      "repo": "graykode/abtop",
       "name": "abtop",
-      "repo": "graykode/abtop"
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "Htop-style TUI to monitor Claude Code and Codex sessions, tokens, and limits.",
+      "features": [
+        "👁 Monitoring",
+        "💰 Token tracking",
+        "📊 Dashboard",
+        "🦀 Rust",
+        "🖥 TUI"
+      ]
     },
     {
-      "description": {
-        "en": "Unified terminal UI to run and switch between multiple AI coding agents."
-      },
-      "features": {
-        "en": [
-          "🤖 Multi-agent",
-          "🎛 Orchestration",
-          "🖥 TUI",
-          "📊 Agent state",
-          "🐍 Python"
-        ]
-      },
-      "language": "Python",
+      "repo": "batrachianai/toad",
       "name": "Toad",
-      "repo": "batrachianai/toad"
-    },
-    {
-      "description": {
-        "en": "TUI session manager to run many AI coding agents via tmux and worktrees."
-      },
-      "features": {
-        "en": [
-          "🎛 Orchestration",
-          "🤖 Multi-agent",
-          "🪟 tmux",
-          "🌲 Git worktrees",
-          "🦀 Rust"
-        ]
-      },
-      "language": "Rust",
-      "name": "Agent of Empires",
-      "repo": "agent-of-empires/agent-of-empires"
-    },
-    {
-      "description": {
-        "en": "Terminal orchestrator that loops AI agents through task lists autonomously."
-      },
-      "features": {
-        "en": [
-          "🎛 Orchestration",
-          "🖥 TUI",
-          "🤖 Multi-agent",
-          "👁 Tracing",
-          "📜 TypeScript"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "Ralph TUI",
-      "repo": "subsy/ralph-tui"
-    },
-    {
-      "description": {
-        "en": "Session manager to run parallel AI coding agents across Git worktrees."
-      },
-      "features": {
-        "en": [
-          "🎛 Session manager",
-          "🌲 Git worktrees",
-          "🔀 Parallel",
-          "🤖 Multi-agent",
-          "📜 TypeScript"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "CCManager",
-      "repo": "kbwo/ccmanager"
-    },
-    {
-      "description": {
-        "en": "Orchestrates 20+ parallel Claude Code agents with tmux monitoring."
-      },
-      "features": {
-        "en": [
-          "🎛 Orchestration",
-          "🔀 20+ parallel",
-          "🪟 tmux",
-          "👁 Monitoring",
-          "🐚 Shell"
-        ]
-      },
-      "language": "Shell",
-      "name": "Claude Code Agent Farm",
-      "repo": "Dicklesworthstone/claude_code_agent_farm"
-    },
-    {
-      "description": {
-        "en": "Terminal mission control to manage and orchestrate many coding-agent sessions."
-      },
-      "features": {
-        "en": [
-          "🎛 Orchestration",
-          "🤖 Multi-agent",
-          "🌲 Git worktrees",
-          "💰 Cost tracking",
-          "⚡ Go"
-        ]
-      },
-      "language": "Go",
-      "name": "Agent Deck",
-      "repo": "asheshgoplani/agent-deck"
-    },
-    {
-      "description": {
-        "en": "Browse and live-tail Claude Code sessions from a terminal UI viewer."
-      },
-      "features": {
-        "en": [
-          "👁 Live-tail",
-          "🖥 TUI",
-          "📊 Session viewer",
-          "🦀 Rust"
-        ]
-      },
-      "language": "Rust",
-      "name": "Claude Code Trace",
-      "repo": "delexw/claude-code-trace"
-    },
-    {
-      "description": {
-        "en": "TUI to run coding agents in parallel across tmux sessions and Git worktrees."
-      },
-      "features": {
-        "en": [
-          "🔀 Parallel",
-          "🤖 Multi-agent",
-          "🪟 tmux",
-          "🌲 Git worktrees",
-          "⚡ Go"
-        ]
-      },
-      "language": "Go",
-      "name": "amux",
-      "repo": "andyrewlee/amux"
-    },
-    {
-      "description": {
-        "en": "TUI kanban board that orchestrates AI coding agents in per-ticket worktrees."
-      },
-      "features": {
-        "en": [
-          "🎛 Orchestration",
-          "🌲 Git worktrees",
-          "🤖 Multi-agent",
-          "📋 Kanban",
-          "⚡ Go"
-        ]
-      },
-      "language": "Go",
-      "name": "OpenKanban",
-      "repo": "TechDufus/openkanban"
-    },
-    {
-      "description": {
-        "en": "Htop for AI costs — live terminal monitor of token spend across providers."
-      },
-      "features": {
-        "en": [
-          "💰 Cost/usage",
-          "👁 Real-time",
-          "📊 Dashboard",
-          "📜 TypeScript",
-          "🖥 TUI"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "tokentop",
-      "repo": "tokentopapp/tokentop"
-    },
-    {
-      "description": {
-        "en": "Spawn and control hierarchies of Claude Code agents from a tmux TUI."
-      },
-      "features": {
-        "en": [
-          "🎛 Orchestration",
-          "🤖 Agent hierarchies",
-          "🪟 tmux",
-          "🌲 Git worktrees",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Shell",
-      "name": "IttyBitty",
-      "repo": "adamwulf/ittybitty"
-    },
-    {
-      "description": {
-        "en": "Terminal observability dashboard for tokens and tool usage across agents."
-      },
-      "features": {
-        "en": [
-          "👁 Monitoring",
-          "📊 Dashboard",
-          "🤖 Multi-agent",
-          "🦀 Rust",
-          "🖥 TUI"
-        ]
-      },
-      "language": "Rust",
-      "name": "agenttop",
-      "repo": "tech4242/agenttop"
-    },
-    {
-      "description": {
-        "en": "Local terminal timeline monitoring every coding agent you run, with cost tracking."
-      },
-      "features": {
-        "en": [
-          "👁 Monitoring",
-          "💰 Cost tracking",
-          "🤖 Multi-agent",
-          "📜 TypeScript",
-          "🖥 TUI"
-        ]
-      },
-      "language": "TypeScript",
-      "name": "agentwatch",
-      "repo": "mishanefedov/agentwatch"
-    },
-    {
-      "description": {
-        "en": "Real-time terminal dashboard for Claude Code, Codex, and agent fleets."
-      },
-      "features": {
-        "en": [
-          "👁 Monitoring",
-          "📊 Dashboard",
-          "🤖 Multi-agent",
-          "💰 Cost tracking",
-          "⚡ Go"
-        ]
-      },
-      "language": "Go",
-      "name": "agent-htop",
-      "repo": "acunningham-ship-it/agent-htop"
-    },
-    {
-      "description": {
-        "en": "Live session dashboard and analytics with a statusline for Claude Code."
-      },
-      "features": {
-        "en": [
-          "👁 Live monitoring",
-          "📊 Dashboard",
-          "💰 Cost/usage",
-          "🐍 Python",
-          "🖥 TUI"
-        ]
-      },
+      "category": "orchestrators",
       "language": "Python",
+      "description": "Unified terminal UI to run and switch between multiple AI coding agents.",
+      "features": [
+        "🤖 Multi-agent",
+        "🎛 Orchestration",
+        "🖥 TUI",
+        "📊 Agent state",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "agent-of-empires/agent-of-empires",
+      "name": "Agent of Empires",
+      "category": "orchestrators",
+      "language": "Rust",
+      "description": "TUI session manager to run many AI coding agents via tmux and worktrees.",
+      "features": [
+        "🎛 Orchestration",
+        "🤖 Multi-agent",
+        "🪟 tmux",
+        "🌲 Git worktrees",
+        "🦀 Rust"
+      ]
+    },
+    {
+      "repo": "subsy/ralph-tui",
+      "name": "Ralph TUI",
+      "category": "orchestrators",
+      "language": "TypeScript",
+      "description": "Terminal orchestrator that loops AI agents through task lists autonomously.",
+      "features": [
+        "🎛 Orchestration",
+        "🖥 TUI",
+        "🤖 Multi-agent",
+        "👁 Tracing",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "kbwo/ccmanager",
+      "name": "CCManager",
+      "category": "orchestrators",
+      "language": "TypeScript",
+      "description": "Session manager to run parallel AI coding agents across Git worktrees.",
+      "features": [
+        "🎛 Session manager",
+        "🌲 Git worktrees",
+        "🔀 Parallel",
+        "🤖 Multi-agent",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "Dicklesworthstone/claude_code_agent_farm",
+      "name": "Claude Code Agent Farm",
+      "category": "orchestrators",
+      "language": "Shell",
+      "description": "Orchestrates 20+ parallel Claude Code agents with tmux monitoring.",
+      "features": [
+        "🎛 Orchestration",
+        "🔀 20+ parallel",
+        "🪟 tmux",
+        "👁 Monitoring",
+        "🐚 Shell"
+      ]
+    },
+    {
+      "repo": "asheshgoplani/agent-deck",
+      "name": "Agent Deck",
+      "category": "orchestrators",
+      "language": "Go",
+      "description": "Terminal mission control to manage and orchestrate many coding-agent sessions.",
+      "features": [
+        "🎛 Orchestration",
+        "🤖 Multi-agent",
+        "🌲 Git worktrees",
+        "💰 Cost tracking",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "andyrewlee/amux",
+      "name": "amux",
+      "category": "orchestrators",
+      "language": "Go",
+      "description": "TUI to run coding agents in parallel across tmux sessions and Git worktrees.",
+      "features": [
+        "🔀 Parallel",
+        "🤖 Multi-agent",
+        "🪟 tmux",
+        "🌲 Git worktrees",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "TechDufus/openkanban",
+      "name": "OpenKanban",
+      "category": "orchestrators",
+      "language": "Go",
+      "description": "TUI kanban board that orchestrates AI coding agents in per-ticket worktrees.",
+      "features": [
+        "🎛 Orchestration",
+        "🌲 Git worktrees",
+        "🤖 Multi-agent",
+        "📋 Kanban",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "tokentopapp/tokentop",
+      "name": "tokentop",
+      "category": "monitoring-companions",
+      "language": "TypeScript",
+      "description": "Htop for AI costs — live terminal monitor of token spend across providers.",
+      "features": [
+        "💰 Cost/usage",
+        "👁 Real-time",
+        "📊 Dashboard",
+        "📜 TypeScript",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "adamwulf/ittybitty",
+      "name": "IttyBitty",
+      "category": "orchestrators",
+      "language": "Shell",
+      "description": "Spawn and control hierarchies of Claude Code agents from a tmux TUI.",
+      "features": [
+        "🎛 Orchestration",
+        "🤖 Agent hierarchies",
+        "🪟 tmux",
+        "🌲 Git worktrees",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "tech4242/agenttop",
+      "name": "agenttop",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "Terminal observability dashboard for tokens and tool usage across agents.",
+      "features": [
+        "👁 Monitoring",
+        "📊 Dashboard",
+        "🤖 Multi-agent",
+        "🦀 Rust",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "mishanefedov/agentwatch",
+      "name": "agentwatch",
+      "category": "monitoring-companions",
+      "language": "TypeScript",
+      "description": "Local terminal timeline monitoring every coding agent you run, with cost tracking.",
+      "features": [
+        "👁 Monitoring",
+        "💰 Cost tracking",
+        "🤖 Multi-agent",
+        "📜 TypeScript",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "slima4/claude-tui",
       "name": "ClaudeTUI",
-      "repo": "slima4/claude-tui"
+      "category": "monitoring-companions",
+      "language": "Python",
+      "description": "Live session dashboard and analytics with a statusline for Claude Code.",
+      "features": [
+        "👁 Live monitoring",
+        "📊 Dashboard",
+        "💰 Cost/usage",
+        "🐍 Python",
+        "🖥 TUI"
+      ]
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "name": "Hermes Agent",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Nous Research's self-improving AI agent with a full TUI, persistent memory, and skill creation.",
+      "features": [
+        "🧠 Self-improving loop",
+        "💾 Persistent memory",
+        "🧩 Auto skills",
+        "🖥 Full TUI",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "ultraworkers/claw-code",
+      "name": "Claw Code",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Public Rust implementation of the claw CLI/TUI agent harness.",
+      "features": [
+        "🦀 Rust",
+        "🧠 Agentic harness",
+        "🛠 Tool execution",
+        "🖥 Terminal TUI",
+        "⚡ Fast startup"
+      ]
+    },
+    {
+      "repo": "cline/cline",
+      "name": "Cline",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Autonomous coding agent available as a terminal CLI, IDE extension, and SDK.",
+      "features": [
+        "🧠 Autonomous loop",
+        "🔌 Multi-provider",
+        "🛠 MCP & browser",
+        "🖥 CLI + IDE",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "codewhale-hq/Codewhale",
+      "name": "Codewhale",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Open-source Rust coding agent for terminal TUI, web, and desktop with multi-agent fleets.",
+      "features": [
+        "🦀 Rust",
+        "🤖 Multi-agent fleets",
+        "🔌 Any model",
+        "🛠 MCP",
+        "🖥 Terminal + Desktop"
+      ]
+    },
+    {
+      "repo": "Kilo-Org/kilocode",
+      "name": "Kilo Code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Open-source agentic engineering platform with terminal CLI/TUI and orchestrator modes.",
+      "features": [
+        "🎛 Orchestrator mode",
+        "🔌 Multi-model",
+        "🛠 MCP",
+        "🖥 CLI + IDE",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "xai-org/grok-build",
+      "name": "Grok Build",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "SpaceXAI's official coding agent harness with a fullscreen, mouse-interactive Rust TUI.",
+      "features": [
+        "🦀 Rust",
+        "🖥 Fullscreen TUI",
+        "🖱 Mouse support",
+        "🧩 Extensible",
+        "🤖 Headless CI mode"
+      ]
+    },
+    {
+      "repo": "HKUDS/OpenHarness",
+      "name": "OpenHarness",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Lightweight open-source agent harness with a terminal TUI, skills, memory, and multi-agent tools.",
+      "features": [
+        "🧠 Agent harness",
+        "🧩 Skills & memory",
+        "🤖 Multi-agent",
+        "🖥 Terminal TUI",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "CodebuffAI/freebuff",
+      "name": "Freebuff",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Free multi-agent terminal AI coding assistant by Codebuff running locally.",
+      "features": [
+        "🤖 Multi-agent",
+        "🆓 Free tier",
+        "🏠 Runs locally",
+        "🖥 Terminal TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "XiaomiMiMo/MiMo-Code",
+      "name": "MiMo Code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Xiaomi's open-source terminal-native coding agent with persistent memory and Plan/Build modes.",
+      "features": [
+        "💾 Persistent memory",
+        "📋 Plan/Build modes",
+        "🔌 BYOK multi-provider",
+        "🎙 Voice input",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "SWE-agent/mini-swe-agent",
+      "name": "mini-swe-agent",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Minimalist terminal software engineering agent from the SWE-agent team.",
+      "features": [
+        "🪶 Minimalist core",
+        "🧪 SWE-bench proven",
+        "🔌 Multi-model",
+        "🖥 Interactive CLI",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "MoonshotAI/kimi-code",
+      "name": "Kimi Code CLI",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Moonshot AI's official terminal coding agent (successor to kimi-cli) with multimodal and ACP support.",
+      "features": [
+        "🧠 Agentic loop",
+        "🖼 Multimodal TUI",
+        "🛠 MCP & ACP",
+        "📋 Plan mode",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "janus-sh/Janus",
+      "name": "Janus",
+      "category": "coding-agents",
+      "language": "JavaScript",
+      "description": "Free terminal coding agent that automatically routes to the strongest available free model.",
+      "features": [
+        "🆓 Free model routing",
+        "🧠 Agentic edits",
+        "💻 Shell execution",
+        "🖥 Terminal TUI",
+        "📜 JavaScript"
+      ]
+    },
+    {
+      "repo": "apache/maka",
+      "name": "Apache Maka",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Apache Incubating local-first Rust agent workspace for terminal and desktop with full session history.",
+      "features": [
+        "🦀 Rust",
+        "🏠 Local-first",
+        "📚 Full audit trail",
+        "🖥 Terminal workbench",
+        "🔓 Apache license"
+      ]
+    },
+    {
+      "repo": "mistralai/mistral-vibe",
+      "name": "Mistral Vibe",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Mistral AI's official minimal CLI coding agent for Devstral/Codestral and local models.",
+      "features": [
+        "🌪 Mistral official",
+        "🦙 Ollama/vLLM support",
+        "🛡 Smart approvals",
+        "🌳 Multi-file edits",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "docker/docker-agent",
+      "name": "Docker Agent",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Docker Engineering's multi-agent TUI builder and runtime configured via declarative YAML.",
+      "features": [
+        "🐳 Docker native",
+        "🤖 Multi-agent YAML",
+        "🛠 MCP tools",
+        "🖥 Terminal TUI",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "vercel-labs/fx",
+      "name": "fx",
+      "category": "coding-agents",
+      "language": "Zig",
+      "description": "Vercel Labs' Unix-style native coding agent written in Zig with a fast terminal interface.",
+      "features": [
+        "⚡ Zig native",
+        "🧱 Unix-style design",
+        "🪶 Lightweight binary",
+        "🖥 Terminal TUI",
+        "🧠 Agentic loop"
+      ]
+    },
+    {
+      "repo": "just-every/code",
+      "name": "Every Code",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Community fork of Codex CLI adding multi-provider orchestration, validation, and automation.",
+      "features": [
+        "🦀 Rust",
+        "🔌 Multi-provider",
+        "🤖 Orchestration",
+        "🧪 Validation",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "letta-ai/letta-code",
+      "name": "Letta Code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Stateful, memory-first terminal coding agent harness that learns and persists context across sessions.",
+      "features": [
+        "💾 Stateful memory",
+        "🧠 Self-improving",
+        "🔌 Multi-provider",
+        "🖥 Terminal CLI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "fuxicodex/Fuxi",
+      "name": "FuXi",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Fast, self-contained terminal AI coding agent for code editing and command execution.",
+      "features": [
+        "🧠 Agentic loop",
+        "🪶 Self-contained",
+        "🔌 Multi-provider",
+        "🖥 Terminal TUI",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "getkimchi/kimchi",
+      "name": "Kimchi",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Terminal coding agent with multi-model orchestration built on the Pi coding agent SDK.",
+      "features": [
+        "🎛 Multi-model routing",
+        "🥧 Pi SDK based",
+        "🧠 Agentic",
+        "🖥 Terminal TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "aattaran/deepclaude",
+      "name": "deepclaude",
+      "category": "coding-agents",
+      "language": "JavaScript",
+      "description": "Runs a Claude Code-style autonomous agent loop over DeepSeek, OpenRouter, or Anthropic-compatible APIs.",
+      "features": [
+        "🔌 DeepSeek & OpenRouter",
+        "🧠 Autonomous loop",
+        "💰 Cost-efficient",
+        "🖥 Terminal TUI",
+        "📜 JavaScript"
+      ]
+    },
+    {
+      "repo": "AntigmaLabs/ante",
+      "name": "Ante",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Self-contained ~15 MB Rust coding agent harness with zero runtime dependencies.",
+      "features": [
+        "🦀 Single Rust binary",
+        "🪶 Zero runtime deps",
+        "⚡ Fast startup",
+        "🖥 Terminal TUI",
+        "🧠 Agent harness"
+      ]
+    },
+    {
+      "repo": "he-yufeng/CoreCoder",
+      "name": "CoreCoder",
+      "category": "coding-agents",
+      "language": "Python",
+      "description": "Minimal pure-Python coding agent inspired by Claude Code, built for readability and hackability.",
+      "features": [
+        "🪶 ~2k LOC core",
+        "🔌 Any LLM",
+        "🛠 Tool loop",
+        "🖥 Terminal TUI",
+        "🐍 Pure Python"
+      ]
+    },
+    {
+      "repo": "stakpak/agent",
+      "name": "Stakpak",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Open-source Rust terminal agent for coding, DevOps, and autonomous infrastructure workflows.",
+      "features": [
+        "🦀 Rust",
+        "☁ DevOps & infra",
+        "🔒 Sandboxed",
+        "🖥 Terminal TUI",
+        "🧠 Autonomous"
+      ]
+    },
+    {
+      "repo": "Twigpine/zero",
+      "name": "Zero",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Local-first Go coding agent with durable local state and bring-your-own-model flexibility.",
+      "features": [
+        "⚡ Go",
+        "🏠 Local-first",
+        "💾 Durable state",
+        "🔌 Any model",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "neovateai/neovate-code",
+      "name": "Neovate Code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Ant Group's open-source terminal coding agent with a plugin system, multi-provider routing, and MCP.",
+      "features": [
+        "🧩 Plugin system",
+        "🔌 Multi-provider",
+        "🛠 MCP",
+        "🧠 Agentic",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "LiuMengxuan04/MiniCode",
+      "name": "MiniCode",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Lightweight terminal coding assistant with a Claude Code-inspired workflow, tool loop, and TUI.",
+      "features": [
+        "🪶 Lightweight",
+        "🔁 Tool loop",
+        "🔌 Multi-provider",
+        "🖥 Terminal TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "OleksandrChekhovskyi/hax",
+      "name": "hax",
+      "category": "coding-agents",
+      "language": "C",
+      "description": "Minimalist, terminal-native coding agent written in pure C with local llama.cpp support.",
+      "features": [
+        "⚙ Pure C",
+        "🦙 Local llama.cpp",
+        "🪶 Minimal footprint",
+        "🖥 Terminal-native",
+        "⚡ Fast"
+      ]
+    },
+    {
+      "repo": "vinhnx/VTCode",
+      "name": "VT Code",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Open-source Rust coding agent with a terminal TUI, code understanding, and shell safety guardrails.",
+      "features": [
+        "🦀 Rust",
+        "🛡 Shell safety",
+        "🔌 Multi-provider",
+        "🛠 MCP",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "tigicion/dao-code",
+      "name": "dao-code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Open-source TypeScript terminal coding agent tuned for DeepSeek models.",
+      "features": [
+        "🧠 Agentic",
+        "🌍 DeepSeek tuned",
+        "🛠 Tools",
+        "🖥 Terminal TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "dragonked2/alphacode",
+      "name": "AlphaCode",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "MIT-licensed Rust coding agent supporting 50+ providers, Ollama, and multi-agent swarm mode.",
+      "features": [
+        "🦀 Rust",
+        "🐝 Swarm mode",
+        "🔌 50+ providers",
+        "🦙 Ollama",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "build-with-groq/groq-code-cli",
+      "name": "Groq Code CLI",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Lightweight, customizable terminal coding CLI powered by Groq's ultra-fast inference.",
+      "features": [
+        "⚡ Groq speed",
+        "🧩 Customizable",
+        "🪶 Lightweight",
+        "🖥 Terminal TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "Muvon/octomind",
+      "name": "Octomind",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "Single-binary, model-agnostic Rust coding agent and MCP-native runtime with a community tap registry.",
+      "features": [
+        "🦀 Single binary",
+        "🛠 MCP-native",
+        "🔌 Any model",
+        "🧩 Tap registry",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "JetBrains/junie",
+      "name": "Junie CLI",
+      "category": "coding-agents",
+      "language": "Shell",
+      "description": "JetBrains' official LLM-agnostic coding agent for the terminal, IDE, and headless CI/CD.",
+      "features": [
+        "🔌 Model-agnostic",
+        "📋 Plan mode",
+        "🤖 Headless CI/CD",
+        "🔗 JetBrains ecosystem",
+        "🖥 Terminal CLI"
+      ]
+    },
+    {
+      "repo": "agentty-org/agentty",
+      "name": "agentty",
+      "category": "coding-agents",
+      "language": "C++",
+      "description": "Single static C++ binary terminal agent harness with sub-50 ms startup and ~21 MB idle RAM.",
+      "features": [
+        "⚡ Sub-50ms startup",
+        "🪶 21 MB RAM",
+        "🔌 Multi-provider",
+        "🖥 Terminal TUI",
+        "⚙ Static C++ binary"
+      ]
+    },
+    {
+      "repo": "maria-rcks/t1code",
+      "name": "t1code",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Terminal-native TUI coding workspace bringing the T3 Code experience into your shell.",
+      "features": [
+        "🖥 Terminal-native",
+        "🤖 Multi-agent",
+        "🌳 Git workflows",
+        "⚡ Fast TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "mttydev/miao",
+      "name": "miao",
+      "category": "coding-agents",
+      "language": "TypeScript",
+      "description": "Open-source terminal AI coding agent with durable sessions and bring-your-own models.",
+      "features": [
+        "💾 Durable sessions",
+        "🔌 Multi-provider",
+        "🧠 Agentic",
+        "🖥 Terminal TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "echoVic/risso",
+      "name": "Orca Agent",
+      "category": "coding-agents",
+      "language": "Rust",
+      "description": "DeepSeek-native terminal coding agent written in Rust.",
+      "features": [
+        "🦀 Rust",
+        "🌍 DeepSeek-native",
+        "🧠 Agentic",
+        "🖥 Terminal TUI",
+        "⚡ Fast"
+      ]
+    },
+    {
+      "repo": "patriceckhart/zot",
+      "name": "zot",
+      "category": "coding-agents",
+      "language": "Go",
+      "description": "Lightweight Go coding agent harness with TUI, JSON, and RPC execution modes.",
+      "features": [
+        "⚡ Go",
+        "🪶 Lightweight",
+        "🖥 TUI + RPC modes",
+        "🔌 Multi-provider",
+        "🧠 Agent harness"
+      ]
+    },
+    {
+      "repo": "herdrdev/herdr",
+      "name": "herdr",
+      "category": "orchestrators",
+      "language": "Rust",
+      "description": "Agent-native terminal multiplexer in a single Rust binary with tmux keys, mouse, and agent socket API.",
+      "features": [
+        "🦀 Single Rust binary",
+        "🤖 Agent-native API",
+        "🪟 Splits & panes",
+        "🖱 Keyboard + mouse",
+        "⚡ No Electron"
+      ]
+    },
+    {
+      "repo": "gastownhall/gastown",
+      "name": "Gas Town",
+      "category": "orchestrators",
+      "language": "Go",
+      "description": "Multi-agent workspace orchestrator for Claude Code, Copilot, and other coding agents with persistent tasks.",
+      "features": [
+        "🎛 Multi-agent orchestration",
+        "💾 Persistent work tracking",
+        "🌲 Git worktrees",
+        "🖥 Terminal native",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "Gaurav-Gosain/tuios",
+      "name": "TUIOS",
+      "category": "orchestrators",
+      "language": "Go",
+      "description": "Vim-modal terminal multiplexer and window manager that tracks what your coding agents are doing.",
+      "features": [
+        "🪟 BSP tiling panes",
+        "👁 Agent-aware status",
+        "✏ Vim modal keys",
+        "🖥 Bubble Tea TUI",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "Gentleman-Programming/gentle-shell",
+      "name": "Gentle Shell",
+      "category": "orchestrators",
+      "language": "TypeScript",
+      "description": "Pi-native workspace for parallel AI-assisted development with terminal orchestration and overview.",
+      "features": [
+        "🥧 Pi-native",
+        "🔀 Parallel agents",
+        "🎛 Orchestration",
+        "🖥 Terminal workspace",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "raine/workmux",
+      "name": "workmux",
+      "category": "orchestrators",
+      "language": "Rust",
+      "description": "Zero-friction Git worktree and tmux window manager built for running parallel AI coding agents.",
+      "features": [
+        "🌲 Git worktrees",
+        "🪟 tmux windows",
+        "🔀 Parallel dev",
+        "🦀 Rust",
+        "⚡ Zero-friction"
+      ]
+    },
+    {
+      "repo": "standardagents/dmux",
+      "name": "dmux",
+      "category": "orchestrators",
+      "language": "TypeScript",
+      "language_override": true,
+      "description": "Dev agent multiplexer for branching, developing, and merging across isolated Git worktrees in parallel.",
+      "features": [
+        "🤖 Multi-agent",
+        "🌲 Git worktrees",
+        "🪟 tmux multiplexer",
+        "🔀 Parallel merges",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "wainmann/agent-manager",
+      "name": "Agent Manager",
+      "category": "orchestrators",
+      "language": "Go",
+      "description": "Tmux TUI for running Claude Code, Codex, OpenCode, and Gemini CLI side-by-side with worktrees and diffs.",
+      "features": [
+        "🤖 Multi-agent",
+        "🪟 tmux TUI",
+        "🌲 Git worktrees",
+        "📝 Diff review",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "yicheng47/runner",
+      "name": "Runner",
+      "category": "orchestrators",
+      "language": "Rust",
+      "description": "Collaborative terminal workspace where Claude Code, Codex, Copilot CLI, Antigravity, and Pi share tasks.",
+      "features": [
+        "🤝 Cross-agent collab",
+        "🤖 Multi-agent",
+        "🦀 Rust",
+        "🖥 Terminal TUI",
+        "🎛 Orchestration"
+      ]
+    },
+    {
+      "repo": "smarzban/tsk",
+      "name": "tsk",
+      "category": "orchestrators",
+      "language": "Rust",
+      "description": "Terminal-native shared task board for humans and coding agents — TUI for you, CLI for agents.",
+      "features": [
+        "📋 Shared task board",
+        "🤖 Agent CLI + Human TUI",
+        "🦀 Rust",
+        "🏠 Local-first",
+        "⚡ Fast"
+      ]
+    },
+    {
+      "repo": "ccusage/ccusage",
+      "name": "ccusage",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "Analyze coding agent token usage, costs, and 5-hour billing blocks from local logs with live monitoring.",
+      "features": [
+        "💰 Cost & token analytics",
+        "👁 Live block monitor",
+        "📊 Daily/session views",
+        "🏠 100% local",
+        "🦀 Rust"
+      ]
+    },
+    {
+      "repo": "getagentseal/codeburn",
+      "name": "codeburn",
+      "category": "monitoring-companions",
+      "language": "TypeScript",
+      "description": "Local-first token usage and cost tracker across 37+ AI coding tools with terminal TUI and web views.",
+      "features": [
+        "💰 Cost breakdown",
+        "🔌 37+ tools supported",
+        "📊 Project & model stats",
+        "🖥 Terminal TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "junhoyeo/tokscale",
+      "name": "tokscale",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "High-performance Rust TUI and CLI for tracking token usage and costs across multiple coding agents.",
+      "features": [
+        "🦀 Rust",
+        "💰 Token & cost tracking",
+        "🤖 Multi-agent",
+        "📊 TUI visualization",
+        "⚡ High-performance"
+      ]
+    },
+    {
+      "repo": "realiti4/claude-swap",
+      "name": "claude-swap",
+      "category": "monitoring-companions",
+      "language": "Python",
+      "description": "Multi-account switcher for Claude Code with automatic rate-limit rotation and a TUI usage dashboard.",
+      "features": [
+        "🔄 Multi-account swap",
+        "⏱ Rate-limit rotation",
+        "📊 Usage dashboard",
+        "🖥 Terminal TUI",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "Dicklesworthstone/coding_agent_session_search",
+      "name": "cass (Session Search)",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "Unified high-performance TUI to index and full-text search local session histories across 30+ coding agents.",
+      "features": [
+        "🔎 Full-text search",
+        "🔌 30+ agents indexed",
+        "🦀 Rust",
+        "🖥 Fast TUI",
+        "🏠 Local-first"
+      ]
+    },
+    {
+      "repo": "marcus/sidecar",
+      "name": "Sidecar",
+      "category": "monitoring-companions",
+      "language": "Go",
+      "description": "Companion TUI alongside CLI agents providing diffs, file trees, conversation history, and task tracking.",
+      "features": [
+        "📝 Live diffs",
+        "📂 File tree",
+        "💬 Session history",
+        "📋 Tasks",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "joeynyc/hermes-hud",
+      "name": "hermes-hud",
+      "category": "monitoring-companions",
+      "language": "Python",
+      "description": "Real-time TUI observability and activity HUD for Hermes Agent sessions.",
+      "features": [
+        "👁 Real-time HUD",
+        "📊 Session telemetry",
+        "🖥 Terminal TUI",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "mikehasa/agentacct",
+      "name": "agentacct",
+      "category": "monitoring-companions",
+      "language": "Python",
+      "description": "Terminal accounting tool breaking down coding agent tasks into tool calls, work steps, and token cost.",
+      "features": [
+        "💰 Task cost accounting",
+        "🔍 Tool-step audit",
+        "📊 Session reports",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "data-goblin/claude-code-filetree",
+      "name": "claude-code-filetree",
+      "category": "monitoring-companions",
+      "language": "TypeScript",
+      "description": "Live IDE-style file tree TUI pane highlighting every file Claude Code reads and edits in real time.",
+      "features": [
+        "📂 Live file tree",
+        "👁 Read/edit tracking",
+        "🖥 Side-pane TUI",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "reyamira/models",
+      "name": "models",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "TUI and CLI for browsing models.dev pricing, benchmarks, coding agents, and AI provider status.",
+      "features": [
+        "📊 Benchmarks & pricing",
+        "🟢 Provider status",
+        "🦀 Rust",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "mag123c/toktrack",
+      "name": "toktrack",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "Ultra-fast Rust TUI token and cost tracker for LLM and coding agent sessions.",
+      "features": [
+        "🦀 Rust",
+        "💰 Token & cost tracking",
+        "⚡ Ultra-fast",
+        "🖥 Terminal TUI"
+      ]
+    },
+    {
+      "repo": "subinium/agf",
+      "name": "agf",
+      "category": "monitoring-companions",
+      "language": "Rust",
+      "description": "Fuzzy-find, search, and resume local coding-agent sessions across Claude, Codex, Kimi, Qwen, and more.",
+      "features": [
+        "🔎 Fuzzy session finder",
+        "▶ Instant resume",
+        "🔌 Multi-agent",
+        "🦀 Rust"
+      ]
+    },
+    {
+      "repo": "phiat/claude-esp",
+      "name": "claude-esp",
+      "category": "monitoring-companions",
+      "language": "Go",
+      "description": "Go TUI streaming Claude Code's hidden thinking, tool calls, and subagents to a separate terminal pane.",
+      "features": [
+        "👁 Hidden thinking stream",
+        "🤝 Subagent tracing",
+        "🔎 Content filters",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "sammcj/gollama",
+      "name": "Gollama",
+      "category": "local-llm-tuis",
+      "language": "Go",
+      "description": "Bubble Tea TUI for listing, inspecting, running, and managing local Ollama models.",
+      "features": [
+        "🦙 Ollama manager",
+        "🖥 Bubble Tea TUI",
+        "📊 VRAM & model info",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "jonigl/mcp-client-for-ollama",
+      "name": "MCP Client for Ollama",
+      "category": "local-llm-tuis",
+      "language": "Python",
+      "description": "Terminal UI MCP client bringing Model Context Protocol tools and resources to local Ollama models.",
+      "features": [
+        "🦙 Ollama-native",
+        "🛠 Full MCP support",
+        "🏠 Local-first",
+        "🖥 Terminal TUI",
+        "🐍 Python"
+      ]
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "name": "T3 Code",
+      "category": "control-planes",
+      "language": "TypeScript",
+      "description": "Open-source desktop, web, and mobile control plane driving Claude Code, Codex, OpenCode, Pi, and ACP agents.",
+      "features": [
+        "📱 Desktop + Web + Mobile",
+        "🤖 Multi-agent threads",
+        "🌲 Git worktrees & PRs",
+        "🌐 Remote access",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "multica-ai/multica",
+      "name": "Multica",
+      "category": "control-planes",
+      "language": "Go",
+      "description": "Team workspace connecting Claude Code, Codex, Antigravity, and other CLI agents across desktop, web, and mobile.",
+      "features": [
+        "👥 Team workspace",
+        "🤖 Multi-agent",
+        "🖥 Desktop + Web + CLI",
+        "🎛 Scriptable API",
+        "⚡ Go"
+      ]
+    },
+    {
+      "repo": "manaflow-ai/cmux",
+      "name": "cmux",
+      "category": "control-planes",
+      "language": "Swift",
+      "description": "Open-source Ghostty-based macOS terminal with vertical tabs and notifications built for AI coding agents.",
+      "features": [
+        "👻 Ghostty-based",
+        "🍎 Native macOS",
+        "🔔 Agent notifications",
+        "📑 Vertical workspaces",
+        "🦅 Swift"
+      ]
+    },
+    {
+      "repo": "BloopAI/vibe-kanban",
+      "name": "Vibe Kanban",
+      "category": "control-planes",
+      "language": "Rust",
+      "description": "Kanban workspace for planning, running, and reviewing parallel Claude Code, Codex, and CLI coding agents.",
+      "features": [
+        "📋 Kanban board",
+        "🤖 Multi-agent",
+        "🌲 Worktree isolation",
+        "📝 Diff review",
+        "🦀 Rust"
+      ]
+    },
+    {
+      "repo": "ParadevAI/Paradev",
+      "name": "Paradev",
+      "category": "control-planes",
+      "language": "TypeScript",
+      "description": "Open-source desktop workspace for orchestrating Claude Code, Codex, OpenCode, Gemini, and Cursor agents.",
+      "features": [
+        "🤖 Multi-agent",
+        "🛠 CLI & MCP control",
+        "🌲 Workspaces",
+        "🖥 Desktop app",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "KunAgent/Kun",
+      "name": "Kun",
+      "category": "control-planes",
+      "language": "TypeScript",
+      "description": "Local-first cross-platform AI workbench uniting terminal agents, Git worktrees, diffs, and notebooks.",
+      "features": [
+        "🏠 Local-first",
+        "🌲 Git worktrees",
+        "🤖 Multi-agent",
+        "📓 Code + Notebooks",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "generalaction/emdash",
+      "name": "Emdash",
+      "category": "control-planes",
+      "language": "TypeScript",
+      "description": "Open-source desktop app for running coding agents in parallel across isolated Git worktrees locally or over SSH.",
+      "features": [
+        "🔀 Parallel agents",
+        "🌲 Git worktrees",
+        "🔐 SSH remote",
+        "🖥 Desktop app",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "eneskirca/nodeterm",
+      "name": "nodeterm",
+      "category": "control-planes",
+      "language": "TypeScript",
+      "description": "Node-based terminal manager placing live tmux-backed agent terminals on an infinite interactive canvas.",
+      "features": [
+        "🗺 Infinite canvas",
+        "🪟 tmux-backed",
+        "🔀 Parallel agents",
+        "🖥 Visual workspace",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "kdlbs/kandev",
+      "name": "Kandev",
+      "category": "control-planes",
+      "language": "Go",
+      "description": "AI Kanban and development environment to orchestrate multi-agent pipelines, review diffs, and open PRs.",
+      "features": [
+        "📋 Kanban & pipelines",
+        "🤖 Multi-agent",
+        "📝 Diff & PR review",
+        "⚡ Go native binary"
+      ]
+    },
+    {
+      "repo": "johannesjo/parallel-code",
+      "name": "Parallel Code",
+      "category": "control-planes",
+      "language": "TypeScript",
+      "description": "Cross-vendor workspace to run Claude Code, Codex, Copilot, and other agent CLIs across parallel worktrees.",
+      "features": [
+        "🌲 Parallel worktrees",
+        "🤖 Multi-vendor agents",
+        "🌳 Merge management",
+        "📜 TypeScript"
+      ]
+    },
+    {
+      "repo": "context-labs/whip",
+      "name": "WhipCode",
+      "category": "control-planes",
+      "language": "Go",
+      "description": "Fast Go coding-agent harness and native desktop workspace with provider-routable models.",
+      "features": [
+        "⚡ Go harness",
+        "🔌 Provider routing",
+        "🍎 Desktop app",
+        "🛠 Tool-use loop"
+      ]
+    },
+    {
+      "repo": "BrokkAi/mjolnir",
+      "name": "Mjolnir",
+      "category": "control-planes",
+      "language": "Go",
+      "description": "Terminal and web control plane for ACP coding agents with durable sessions, quotas, and remote control.",
+      "features": [
+        "🔌 ACP native",
+        "💾 Durable sessions",
+        "🌐 Terminal + Web UI",
+        "💰 Quota tracking",
+        "⚡ Go"
+      ]
+    }
+  ],
+  "commercial": [
+    {
+      "name": "Amp",
+      "vendor": "Sourcegraph",
+      "url": "https://ampcode.com",
+      "description": "Multi-model terminal coding agent with subagents, an Oracle reasoning mode, and remote control.",
+      "features": [
+        "🧠 Multi-model",
+        "🤝 Sub-agents",
+        "🔮 Oracle mode",
+        "🌐 Remote control"
+      ]
+    },
+    {
+      "name": "Antigravity CLI",
+      "vendor": "Google",
+      "url": "https://antigravity.google",
+      "description": "Google's agent-first terminal coding platform with multi-agent workflows and deep tool integration.",
+      "features": [
+        "🌟 Google official",
+        "🤖 Multi-agent",
+        "🛠 MCP & tools",
+        "🖥 Terminal CLI"
+      ]
+    },
+    {
+      "name": "CodeBuddy CLI",
+      "vendor": "Tencent Cloud",
+      "url": "https://www.codebuddy.com",
+      "description": "Tencent's terminal coding agent with custom subagent definitions, lifecycle hooks, and MCP extensions.",
+      "features": [
+        "🤖 Custom sub-agents",
+        "🪝 Hooks",
+        "🛠 MCP",
+        "☁ Enterprise ready"
+      ]
+    },
+    {
+      "name": "Cortex Code CLI",
+      "vendor": "Snowflake",
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-code",
+      "description": "Snowflake's terminal coding and data-engineering agent connected natively to Snowflake workspaces.",
+      "features": [
+        "❄ Snowflake native",
+        "🗄 Data & SQL engineering",
+        "🧠 Agentic loop",
+        "🖥 Terminal CLI"
+      ]
+    },
+    {
+      "name": "Cursor CLI",
+      "vendor": "Anysphere",
+      "url": "https://cursor.com/cli",
+      "description": "Cursor's official terminal agent with Agent/Plan/Ask modes, .cursor/rules, MCP, and headless CI support.",
+      "features": [
+        "📋 Plan/Ask/Agent modes",
+        "🔌 Multi-model",
+        "🛠 MCP & rules",
+        "🤖 Headless CI"
+      ]
+    },
+    {
+      "name": "Kiro CLI",
+      "vendor": "AWS",
+      "url": "https://kiro.dev/cli/",
+      "description": "AWS's terminal coding agent (successor to Amazon Q Developer CLI) with steering files, hooks, and sandboxes.",
+      "features": [
+        "☁ AWS native",
+        "📐 Steering files",
+        "🪝 Hooks & MCP",
+        "🔒 Cloud sandboxes"
+      ]
+    },
+    {
+      "name": "Qoder CLI",
+      "vendor": "Qoder",
+      "url": "https://qoder.com",
+      "description": "Autonomous terminal coding agent with Quest, Plan, and headless modes plus an embeddable Agent SDK.",
+      "features": [
+        "📋 Quest & Plan modes",
+        "🧠 Autonomous loop",
+        "🧩 Agent SDK",
+        "🤖 Headless mode"
+      ]
+    },
+    {
+      "name": "Rovo Dev CLI",
+      "vendor": "Atlassian",
+      "url": "https://www.atlassian.com/software/rovo-dev",
+      "description": "Atlassian's terminal coding agent tightly integrated with Jira issues, Confluence docs, and PR workflows.",
+      "features": [
+        "🔗 Jira & Confluence",
+        "🌳 PR workflows",
+        "🛡 Enterprise permissions",
+        "🖥 Terminal CLI"
+      ]
     }
   ]
 }
