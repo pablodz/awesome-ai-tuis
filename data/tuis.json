@@ -1324,6 +1324,24 @@
       "language": "Python",
       "name": "ClaudeTUI",
       "repo": "slima4/claude-tui"
+    },
+    {
+      "description": {
+        "en": "Keep your coding agent's questions, approvals and notes pinned in a TUI until you resolve them."
+      },
+      "features": {
+        "en": [
+          "📌 Numbered pins",
+          "✅ Resolve & undo",
+          "💬 Messages to your agent",
+          "☑ Checkboxes",
+          "🛠 MCP & CLI",
+          "⚡ Go"
+        ]
+      },
+      "language": "Go",
+      "name": "pins",
+      "repo": "Hokid/pins"
     }
   ]
 }
