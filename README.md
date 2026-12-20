@@ -194,6 +194,7 @@ A hand-picked list of **TUI (Terminal User Interface)** coding agents, multi-age
 | 11 | [**WhipCode**](https://github.com/context-labs/whip) | 890 | Go | Fast Go coding-agent harness and native desktop workspace with provider-routable models. | ⚡ Go harness · 🔌 Provider routing · 🍎 Desktop app · 🛠 Tool-use loop |
 | 12 | [**Lanes**](https://github.com/lanes-sh/app) | 285 | — | Agentic desktop workspace for running parallel CLI coding agents across worktrees and lanes. | 🎛 Parallel agents · 🖥 Orchestration · 🔌 Multi-provider · 📊 Dashboard |
 | 13 | [**Mjolnir**](https://github.com/BrokkAi/mjolnir) | 144 | Go | Terminal and web control plane for ACP coding agents with durable sessions, quotas, and remote control. | 🔌 ACP native · 💾 Durable sessions · 🌐 Terminal + Web UI · 💰 Quota tracking · ⚡ Go |
+| - | [ReMynd](https://remyndai.com) | - | - | Local photographic memory for your Mac and your AI agents. | - |
 
 ---
 
