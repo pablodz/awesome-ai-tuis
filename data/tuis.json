@@ -1883,6 +1883,19 @@
       ]
     },
     {
+      "repo": "Orkas-AI/Orkas",
+      "name": "Orkas",
+      "category": "control-planes",
+      "language": "JavaScript",
+      "description": "Desktop workspace for running Claude Code, Codex and OpenCode sessions alongside project files and tasks.",
+      "features": [
+        "🖥 Desktop app",
+        "🏠 Local-first",
+        "🤖 Multi-agent sessions",
+        "📋 Project tasks"
+      ]
+    },
+    {
       "repo": "pingdotgg/t3code",
       "name": "T3 Code",
       "category": "control-planes",
